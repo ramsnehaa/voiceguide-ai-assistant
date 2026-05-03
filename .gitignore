@@ -7,7 +7,7 @@ __pycache__/
 *.pyo
 
 # Environment secrets
-.env
+voice_rag_blind_assistant/.env
 
 # Generated FAISS index (re-create with rag/ingest.py)
 voice_rag_blind_assistant/faiss_index/
@@ -15,3 +15,5 @@ voice_rag_blind_assistant/faiss_index/
 # Temp audio files
 *.wav
 
+# data
+voice_rag_blind_assistant/data/
