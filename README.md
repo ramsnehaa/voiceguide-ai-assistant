@@ -1,5 +1,7 @@
 # Voice Guide
 
+[![tests](https://github.com/ramsnehaa/voiceguide-ai-assistant/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ramsnehaa/voiceguide-ai-assistant/actions/workflows/test.yml)
+
 **Stuck in TalkBack? Say what went wrong and hear one checked step to fix it. Works without internet.**
 
 TalkBack is the screen reader on Android phones. Its gestures are hard to learn, and in published studies beginners often needed a sighted person to get unstuck ([2015](http://web.tecnico.ulisboa.pt/hugo.nicolau/publications/2015/Rodrigues-ASSETS-2015.pdf), [2021](https://mohitjaindr.github.io/pdfs/c32-chi-2021.pdf)). Voice Guide runs on a computer beside the phone and answers in speech.
@@ -14,6 +16,22 @@ Voice Guide:  Try this instead. With one finger, swipe down and then left, in on
 You:          I'm not done yet.
 Voice Guide:  Take your time. Tell me when you're ready.
 ```
+
+## Key numbers
+
+| Result | What it measures | Evidence |
+|---|---|---|
+| **90%** | of unseen problems matched to the right card, with at most one follow-up question | 57 of 63; 43 needed no question |
+| **1.6%** | of unseen problems given a wrong card outright | 1 of 63 |
+| **20 of 20** | unseen off-topic requests declined instead of guessed | written by Gemini |
+| **8 → 0** | times it moved on or cancelled while the user needed help | 13 phrases, known while building |
+| **72% faster** | reply after the user stops speaking | median 8.7 s → 2.4 s; 9 turns |
+| **94% fewer** | word errors with other people talking | 224% → 12.8%; 60 clips |
+| **99%** | word accuracy on clear speech | 60 clips, 3 English accents |
+
+It also completed a 9-turn spoken session **with the network blocked**. Speech was computer-generated, and the unseen questions were written by Gemini, not by users. Old and new versions were compared on the same laptop.
+
+Check these numbers yourself: `python eval/metrics.py --check` recalculates them from the [raw results](eval/results), and it runs on every push.
 
 ## Run it
 
@@ -56,7 +74,7 @@ microphone -> stop when the user stops -> Whisper -> clear command? -> yes: act 
 
 The first version let Gemini write the steps. When tested, a small Gemini model confidently gave wrong gestures, such as the one for screen search when asked how to go back. A blind beginner can't easily tell. So AI only *understands* the question here. The answer is always a sourced card, or "I won't guess".
 
-## Results
+## Full results
 
 Measured on 24 December 2026 on a Ryzen 7 8840HS laptop. "Before" is the old version at commit `cfd8027`.
 
