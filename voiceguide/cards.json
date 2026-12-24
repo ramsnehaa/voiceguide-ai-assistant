@@ -1,0 +1,754 @@
+[
+ {
+  "id": "pause_speech",
+  "title": "Pausing the voice",
+  "steps": [
+   "Tap the screen once with two fingers.",
+   "Touch the screen once with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6006598",
+  "phone_checked": false,
+  "examples": [
+   "make it be quiet",
+   "it won't shut up",
+   "stop reading to me",
+   "how do I pause the voice",
+   "silence the speech for now",
+   "it keeps on reading out loud",
+   "Could you please just pause my screen reader for a second",
+   "I need a moment, can you quiet the voice",
+   "please shut this voice up",
+   "pause the screen reader for a moment",
+   "hush for a second",
+   "be quiet for now",
+   "Can you turn the voice down for a second",
+   "I need a moment of silence please",
+   "Could you make it quiet for just a bit",
+   "it goes on and on talking",
+   "quiet please, only for a short time",
+   "I want silence for a minute",
+   "the talking does not end"
+  ]
+ },
+ {
+  "id": "open_item",
+  "title": "Opening something",
+  "steps": [
+   "Touch it once so you hear its name. Then tap twice quickly with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007100",
+  "phone_checked": false,
+  "examples": [
+   "the app does not open",
+   "I tapped the icon and nothing opened",
+   "how do I open an app",
+   "how do I press a button",
+   "it only says the name but does not start",
+   "how do I select something",
+   "I touched that button, but nothing happened",
+   "It just says the name, I need it open",
+   "tapping the camera icon does nothing",
+   "pressing it does nothing",
+   "it won't launch",
+   "nothing happens when I press the button",
+   "I touch it but it only reads the name",
+   "I can't tap it, it just says the name but doesn't work",
+   "The button isn't working, can you help",
+   "the app will not start when I press it",
+   "I pressed on it but it does not go in",
+   "touching the icon is not enough"
+  ]
+ },
+ {
+  "id": "scroll",
+  "title": "Scrolling",
+  "steps": [
+   "Swipe with two fingers. Up moves down the page, and down moves back up."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I scroll",
+   "the page is not moving",
+   "I can't see the rest of the list",
+   "how do I get further down the page",
+   "scrolling does not work with one finger",
+   "This screen just won't go anywhere when I swipe",
+   "I'm trying to scroll, but nothing happens",
+   "Could you help me move this page, please",
+   "my contacts list will not go down",
+   "the screen won't move when I swipe",
+   "move the page down",
+   "see more of the page",
+   "I can't scroll down, it's stuck",
+   "Can you help me move this page",
+   "I want to go lower in the list",
+   "the rest of the contacts are not coming",
+   "sliding with my finger does not move the page"
+  ]
+ },
+ {
+  "id": "back",
+  "title": "Going back",
+  "steps": [
+   "With two fingers, swipe in from the left or right edge of the screen.",
+   "With one finger, swipe down and then left, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I go back",
+   "take me to the previous screen",
+   "how do I leave this page",
+   "I opened the wrong thing and want to get out",
+   "there is no back button",
+   "how do I exit this app",
+   "how do I close the app",
+   "Could you please take me back to where I was",
+   "I want to go back to the last page, please",
+   "I'm lost and need to go back again",
+   "Please take me back to that other screen, please",
+   "Could you please bring me back to where I was",
+   "get me out of this screen",
+   "go one screen back",
+   "undo that and return",
+   "return to where I was",
+   "Can you tell me how to go back",
+   "Where is the screen I was on",
+   "I went into some page and I can't come out",
+   "how do I return from here",
+   "the previous page please",
+   "I am trapped in this app"
+  ]
+ },
+ {
+  "id": "home",
+  "title": "Going to the home screen",
+  "steps": [
+   "With two fingers, swipe up from the bottom of the screen.",
+   "With one finger, swipe up and then left, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I go home",
+   "take me to the main screen",
+   "I can't reach my home screen",
+   "where are my main apps",
+   "how do I get out to the start screen",
+   "I need to get back to the beginning of the phone",
+   "go to the front page of my phone",
+   "start screen please",
+   "go to the very first screen",
+   "the beginning of my phone",
+   "I can't find the screen where I start my phone",
+   "Where is the button that takes me back to the main menu",
+   "bring me to the home screen",
+   "how do I reach home from here",
+   "I want the first screen with my apps"
+  ]
+ },
+ {
+  "id": "recent_apps",
+  "title": "Switching to another app",
+  "steps": [
+   "With two fingers, swipe up from the bottom of the screen and hold.",
+   "With one finger, swipe left and then up, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "switch between apps",
+   "show my recent apps",
+   "I was in another app and want to return to it",
+   "how do I see the apps that are open",
+   "go to the last app I used",
+   "Could you help me go back to the pictures app",
+   "jump to the app I had open before",
+   "go back to the other app",
+   "return to the app from before",
+   "I was reading something in a different app",
+   "I need to go back to the other app I was using",
+   "Can you help me find the app I had open before",
+   "Where is the app I was just in",
+   "I want the last app again",
+   "how do I jump between two apps",
+   "open again the app I used a minute ago"
+  ]
+ },
+ {
+  "id": "answer_call",
+  "title": "Answering a call",
+  "steps": [
+   "Tap twice quickly with two fingers.",
+   "Slowly drag one finger around the screen until you hear Answer. Then tap twice with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "someone is calling me",
+   "how do I answer the phone",
+   "I can't take the call",
+   "how do I accept an incoming call",
+   "the phone rings but I can't answer",
+   "I don't seem to be able to pick up the phone",
+   "It's ringing, but I can't answer it",
+   "my mother is calling, what do I press",
+   "pick up the phone",
+   "pick up the call",
+   "take the call",
+   "I can't see who is calling, can you help me",
+   "The phone is ringing, but I don't know how to answer",
+   "Can you tell me who is on the phone",
+   "a call is coming, how do I take it",
+   "the call keeps ringing and I can't receive it"
+  ]
+ },
+ {
+  "id": "end_call",
+  "title": "Ending a call",
+  "steps": [
+   "Tap twice quickly with two fingers.",
+   "Slowly drag one finger around the screen until you hear End call. Then tap twice with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I end the call",
+   "the call won't end",
+   "how do I put the phone down",
+   "disconnect the call",
+   "we finished talking but the call is still on",
+   "I can't seem to hang up this call",
+   "how can I cut the call",
+   "hang up",
+   "hang up the phone",
+   "I want to hang up on them",
+   "finish the phone call",
+   "I can't hang up the call, help",
+   "How do I stop the call",
+   "how do I put down the call",
+   "the call is not disconnecting"
+  ]
+ },
+ {
+  "id": "media",
+  "title": "Pausing or playing music and video",
+  "steps": [
+   "Tap twice quickly with two fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "stop the song",
+   "pause the video",
+   "how do I play music",
+   "the video won't stop",
+   "sound from an app keeps going",
+   "turn the music off",
+   "I can't seem to stop the music right now",
+   "Please help me pause this video, it's still playing",
+   "youtube is still playing",
+   "the song keeps playing",
+   "pause the music",
+   "stop the video",
+   "The sound is still going, can you stop it",
+   "I can't make the music stop by myself",
+   "Help me turn off the video noise",
+   "the song is not stopping",
+   "the music won't pause",
+   "how do I stop the radio playing"
+  ]
+ },
+ {
+  "id": "previous_item",
+  "title": "Moving to the item before",
+  "steps": [
+   "Swipe left with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "I went too far",
+   "go to the item before this",
+   "I missed the button and went past it",
+   "how do I move backwards through the items",
+   "I skipped it by mistake",
+   "I accidentally went past the thing I needed",
+   "I passed over the send button",
+   "I passed it",
+   "I went one too far",
+   "swiped too much and missed it",
+   "I passed the thing I wanted by accident",
+   "I crossed the thing I needed",
+   "one item before please"
+  ]
+ },
+ {
+  "id": "next_item",
+  "title": "Moving to the next item",
+  "steps": [
+   "Swipe right with one finger."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I move to the next thing",
+   "how do I move around the screen",
+   "how do I go through the items one by one",
+   "go forward one item"
+  ]
+ },
+ {
+  "id": "explore",
+  "title": "Finding something on the screen",
+  "steps": [
+   "Slowly drag one finger around the screen. Stop when you hear what you want.",
+   "With one finger, swipe left and then down, in one movement. This opens screen search. Type the word you want."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6006598",
+  "phone_checked": false,
+  "examples": [
+   "I can't find what I'm looking for",
+   "where is the button",
+   "there is too much on the screen",
+   "how do I find something on this page",
+   "how do I search the screen",
+   "it takes too long to swipe to it",
+   "I can't seem to find the button I need here",
+   "This screen is just so full of things, it's confusing",
+   "Could you please help me locate a specific button",
+   "I don't know where the search box is",
+   "I can't find the button",
+   "too many things here",
+   "help me find one thing on this screen",
+   "I can't find the button you want me to press",
+   "Can you tell me where to touch on the screen",
+   "so many buttons, I can't get to the one I need",
+   "how do I locate a button",
+   "where on the screen is the send button"
+  ]
+ },
+ {
+  "id": "black_screen",
+  "title": "Bringing the picture back",
+  "steps": [
+   "Tap once with three fingers to open the TalkBack menu. Swipe right until you hear Show screen. Then tap twice.",
+   "Press both volume buttons together, three times."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007066",
+  "phone_checked": false,
+  "examples": [
+   "the display is dark but I hear the voice",
+   "other people say my screen is off",
+   "the screen is blank but it still speaks",
+   "how do I show the screen again",
+   "my phone screen is hidden",
+   "my friend says the phone display is off",
+   "my screen is black",
+   "everything went dark but it talks",
+   "the light of the screen is gone",
+   "The screen is dark, but I can hear the phone",
+   "I can't see the screen, but the voice is working",
+   "the screen is dark though the voice is there",
+   "no picture on my phone but it talks"
+  ]
+ },
+ {
+  "id": "speech_rate",
+  "title": "Changing the speaking speed",
+  "steps": [
+   "Swipe up and then down, in one movement. Repeat until you hear Speech rate. Then swipe down to go slower, or up to go faster.",
+   "Swipe up or down with three fingers until you hear Speech rate. Then swipe down with one finger to go slower."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007066",
+  "phone_checked": false,
+  "examples": [
+   "the voice is too quick",
+   "slow down the speech",
+   "make the voice slower",
+   "make it speak faster",
+   "the words come so fast I miss them",
+   "Could you please slow down a little, please",
+   "she speaks like a train, slower please",
+   "talk slower",
+   "it speaks too fast for me",
+   "The voice is going too quick, I can't keep up",
+   "Can you slow it down so I can hear better",
+   "the voice is rushing",
+   "reduce the speed of talking"
+  ]
+ },
+ {
+  "id": "talkback_on",
+  "title": "Turning TalkBack on",
+  "steps": [
+   "Hold both volume buttons down for a few seconds.",
+   "Say, Hey Google, turn on TalkBack.",
+   "If TalkBack is on but quiet, tap once with two fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007100",
+  "phone_checked": false,
+  "examples": [
+   "there is no voice any more",
+   "my phone went silent",
+   "how do I turn on TalkBack",
+   "it does not speak when I touch it",
+   "the screen reader is off",
+   "the voice is gone",
+   "The phone just stopped reading to me, it's completely quiet",
+   "my phone is not speaking today",
+   "it is not reading anything to me now",
+   "the talking stopped by itself",
+   "I hear nothing when I touch the phone",
+   "My phone isn't talking anymore",
+   "It stopped reading what I type",
+   "I can't hear it, and it won't speak",
+   "it has become quiet and says nothing",
+   "the reading voice is not coming"
+  ]
+ },
+ {
+  "id": "talkback_off",
+  "title": "Turning TalkBack off",
+  "steps": [
+   "Hold both volume buttons down for a few seconds.",
+   "Say, Hey Google, turn off TalkBack."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007100",
+  "phone_checked": false,
+  "examples": [
+   "how do I turn off TalkBack",
+   "switch off the screen reader",
+   "I don't need TalkBack right now",
+   "disable the voice completely",
+   "someone else wants to use my phone without the voice",
+   "how can I remove this talking feature",
+   "get rid of this voice for good",
+   "switch the talking feature off",
+   "How do I stop the phone from making noise",
+   "Can you turn off the voice on my phone",
+   "remove the voice from my phone",
+   "I want normal touch without the voice"
+  ]
+ },
+ {
+  "id": "reading_unit",
+  "title": "Changing how much is read at a time",
+  "steps": [
+   "Swipe up and then down, in one movement. Repeat until you hear Words or Lines. Then swipe down to read on.",
+   "Swipe up or down with three fingers until you hear Words or Lines."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007066",
+  "phone_checked": false,
+  "examples": [
+   "it spells everything out",
+   "it reads character by character",
+   "I want to hear whole words",
+   "how do I read line by line",
+   "it says single letters instead of words",
+   "It's just reading one letter at a time, it's really frustrating",
+   "I need it to say the whole word, please, I can't read like this",
+   "it is reading a b c instead of the word",
+   "it reads one letter at a time",
+   "letter by letter is too slow",
+   "This phone shows only letters, not words",
+   "it is saying each alphabet separately",
+   "I hear only one letter each time"
+  ]
+ },
+ {
+  "id": "notifications",
+  "title": "Opening notifications",
+  "steps": [
+   "With two fingers, swipe down from the top of the screen.",
+   "With one finger, swipe right and then down, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I read my notifications",
+   "I got an alert and want to hear it",
+   "where are my messages alerts",
+   "how do I open the notification panel",
+   "something popped up and I want to check it",
+   "This little alert just popped up, but I can't get to it",
+   "I'm trying to open the notification, but it won't appear",
+   "I want to check my alerts",
+   "a message alert came in",
+   "open my alerts",
+   "I can't see where the notification is",
+   "Can you help me find the message",
+   "how do I hear what alert came",
+   "the notification bar will not come down",
+   "check what notification I got"
+  ]
+ },
+ {
+  "id": "dismiss_notifications",
+  "title": "Closing notifications",
+  "steps": [
+   "With two fingers, swipe up from the bottom of the screen.",
+   "With one finger, swipe down and then left, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I close the notifications",
+   "get rid of the notification panel",
+   "I am stuck in the notifications"
+  ]
+ },
+ {
+  "id": "quick_settings",
+  "title": "Opening quick settings",
+  "steps": [
+   "First open notifications: with two fingers, swipe down from the top. Then swipe down again with two fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I open quick settings",
+   "where do I turn on wifi quickly",
+   "how do I get to the torch",
+   "turn bluetooth on from the top menu"
+  ]
+ },
+ {
+  "id": "long_press",
+  "title": "Pressing and holding",
+  "steps": [
+   "Tap twice, and on the second tap keep your finger down."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I long press",
+   "I need to hold the button down",
+   "how do I record a voice message by holding",
+   "press and hold does not work",
+   "hold the microphone button",
+   "It just keeps tapping, I can't get it to hold down",
+   "I'm trying to press and hold this button, please",
+   "the record button must be held down",
+   "keep the button pressed",
+   "it only taps when I need to hold",
+   "I can't hold the button, it just clicks",
+   "Can you help me press it longer",
+   "It doesn't stay down when I touch it",
+   "the button needs a long press",
+   "it clicks once when I want to keep holding",
+   "how do I keep a button held"
+  ]
+ },
+ {
+  "id": "read_all",
+  "title": "Reading the whole screen",
+  "steps": [
+   "Tap three times quickly with two fingers.",
+   "Tap once with three fingers to open the TalkBack menu. Swipe right until you hear Read from focused item. Then tap twice."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "read everything to me",
+   "read the page from here",
+   "keep reading without stopping",
+   "how do I listen to a whole article",
+   "read continuously",
+   "Could you please read the whole page to me",
+   "read this news story fully",
+   "read it all out",
+   "read the whole thing to me",
+   "I can't see, so I need you to read everything",
+   "Please read from the top without moving my fingers",
+   "Can you read the whole page slowly, one part at a time",
+   "just read the full page by itself",
+   "I don't want to move item by item, read all of it",
+   "read from top to bottom"
+  ]
+ },
+ {
+  "id": "practice",
+  "title": "Practising gestures",
+  "steps": [
+   "Tap once with four fingers. This opens a safe practice screen.",
+   "Tap once with three fingers to open the TalkBack menu. Choose TalkBack settings, then Tutorial and help, then Tutorial."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "where can I practise",
+   "I want to learn the gestures",
+   "is there a tutorial",
+   "I am new and want to try the movements safely",
+   "teach me how to use TalkBack",
+   "I want to train my fingers first",
+   "let me practise first",
+   "I want to try things without making a mistake",
+   "I am scared of pressing something wrong, let me practise",
+   "where can I rehearse the finger movements"
+  ]
+ },
+ {
+  "id": "menu",
+  "title": "Opening the TalkBack menu",
+  "steps": [
+   "Tap once with three fingers.",
+   "With one finger, swipe down and then right, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6007066",
+  "phone_checked": false,
+  "examples": [
+   "how do I open the TalkBack menu",
+   "where are the TalkBack options",
+   "open TalkBack settings"
+  ]
+ },
+ {
+  "id": "slider",
+  "title": "Moving a slider",
+  "steps": [
+   "Find the slider. Then swipe up to raise it, or down to lower it."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6006598",
+  "phone_checked": false,
+  "examples": [
+   "how do I move a slider",
+   "I can't change the brightness bar",
+   "how do I drag the volume bar",
+   "the slider does not move"
+  ]
+ },
+ {
+  "id": "typing",
+  "title": "Typing on the keyboard",
+  "steps": [
+   "Slide one finger over the keyboard until you hear the letter. Then lift your finger to type it.",
+   "Some keys, like Shift or Enter, need two quick taps."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6006598",
+  "phone_checked": false,
+  "examples": [
+   "how do I type",
+   "the letters do not come when I tap the keyboard",
+   "how do I write a message",
+   "typing is not working",
+   "how do I use the keyboard",
+   "I just can't seem to get the letters to appear when I tap",
+   "This keyboard isn't working the way I expect it to",
+   "Could you please show me how to type a simple word",
+   "how do I enter my name in the box",
+   "the keyboard is not writing my letters",
+   "I can't enter any letters",
+   "I can't find the letters to type",
+   "Where is the button for \"A\"",
+   "how do I put in letters",
+   "I press the letters but nothing gets written"
+  ]
+ },
+ {
+  "id": "close_keyboard",
+  "title": "Closing the keyboard",
+  "steps": [
+   "With two fingers, swipe in from the left or right edge of the screen.",
+   "With one finger, swipe down and then left, in one movement."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6006598",
+  "phone_checked": false,
+  "examples": [
+   "how do I hide the keyboard",
+   "the keyboard is in the way",
+   "close the keyboard"
+  ]
+ },
+ {
+  "id": "copy",
+  "title": "Copying text",
+  "steps": [
+   "Move to the text. Then tap twice quickly with three fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I copy text",
+   "copy this message",
+   "copy what it just read"
+  ]
+ },
+ {
+  "id": "paste",
+  "title": "Pasting text",
+  "steps": [
+   "Move to the text box. Then tap three times quickly with three fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "how do I paste",
+   "put the copied text here",
+   "paste the message I copied"
+  ]
+ },
+ {
+  "id": "all_apps",
+  "title": "Opening the list of all apps",
+  "steps": [
+   "Go to the home screen. Then swipe up with two fingers."
+  ],
+  "source": "https://support.google.com/accessibility/android/answer/6151827",
+  "phone_checked": false,
+  "examples": [
+   "show me all my apps",
+   "where is the list of apps",
+   "an app is not on my home screen",
+   "open the app drawer",
+   "How do I get to the place where all my apps are"
+  ]
+ },
+ {
+  "id": "what_double_tap",
+  "title": "What double tap means",
+  "steps": [
+   "Double tap means touching the screen two times quickly, in the same place, like knocking on a door."
+  ],
+  "source": null,
+  "phone_checked": false,
+  "examples": [
+   "what is a double tap",
+   "what does tapping twice mean",
+   "explain tapping",
+   "what is a tap"
+  ]
+ },
+ {
+  "id": "what_swipe",
+  "title": "What swipe means",
+  "steps": [
+   "To swipe, touch the screen, slide your finger quickly in one direction, and lift it."
+  ],
+  "source": null,
+  "phone_checked": false,
+  "examples": [
+   "what is a swipe",
+   "explain swiping",
+   "what does swipe mean",
+   "how do I swipe",
+   "what do you mean by swipe"
+  ]
+ },
+ {
+  "id": "what_talkback",
+  "title": "What TalkBack is",
+  "steps": [
+   "TalkBack is the voice on an Android phone. It reads what is under your finger, so you can use the phone without seeing it."
+  ],
+  "source": null,
+  "phone_checked": false,
+  "examples": [
+   "what is TalkBack",
+   "what is a screen reader",
+   "why does my phone talk"
+  ]
+ }
+]

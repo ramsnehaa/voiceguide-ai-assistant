@@ -1,19 +1,9 @@
-# Virtual environment
+.env
+.env.*
 venv/
-
-# Python cache
+.venv/
 __pycache__/
 *.pyc
-*.pyo
-
-# Environment secrets
-voice_rag_blind_assistant/.env
-
-# Generated FAISS index (re-create with rag/ingest.py)
-voice_rag_blind_assistant/faiss_index/
-
-# Temp audio files
+.pytest_cache/
 *.wav
-
-# data
-voice_rag_blind_assistant/data/
+eval/_old_app/
