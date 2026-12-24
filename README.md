@@ -21,11 +21,11 @@ Voice Guide:  Take your time. Tell me when you're ready.
 
 | Result | What it measures | Evidence |
 |---|---|---|
-| **90%** | of unseen problems matched to the right card, with at most one follow-up question | 57 of 63; 43 needed no question |
+| **90%** | of unseen problems got the right card, or were offered it in one follow-up question | 57 of 63; 43 needed no question |
 | **1.6%** | of unseen problems given a wrong card outright | 1 of 63 |
 | **20 of 20** | unseen off-topic requests declined instead of guessed | written by Gemini |
 | **8 → 0** | times it moved on or cancelled while the user needed help | 13 phrases, known while building |
-| **72% faster** | reply after the user stops speaking | median 8.7 s → 2.4 s; 9 turns |
+| **72% shorter wait** | from the user finishing to the reply starting | median 8.7 s → 2.4 s; 10 and 9 turns |
 | **94% fewer** | word errors with other people talking | 224% → 12.8%; 60 clips |
 | **99%** | word accuracy on clear speech | 60 clips, 3 English accents |
 
