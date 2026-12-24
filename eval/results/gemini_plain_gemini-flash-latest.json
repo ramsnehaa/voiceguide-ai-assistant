@@ -1,0 +1,72 @@
+[
+ {
+  "id": 5,
+  "q": "I want to get back to the home screen but swiping up does nothing.",
+  "want": "Two-finger swipe up from the bottom, or swipe up then left",
+  "answer": "Try one of these TalkBack gestures:\n\n1. **The Classic Gesture (Most Reliable):** Swipe **up and then immediately left** in one continuous, fluid motion (like an upside-down \"L\").\n2. **Two-Finger Swipe:** Swipe up from the bottom edge of the screen using **two fingers**.\n3. **Slow Drag:** Place one finger at the very bottom edge, slide it slowly upward until you feel a vibration or hear a tone, then lift your finger.",
+  "words": 70,
+  "secs": 27.87,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ },
+ {
+  "id": 6,
+  "q": "My phone is ringing and I can't pick up the call.",
+  "want": "Double tap with two fingers",
+  "answer": "Try one of these immediately:\n\n1. **Swipe up with two fingers.** (TalkBack requires two fingers for standard swipe-to-answer screens).\n2. **Find the button:** Slide your finger around the bottom half of the screen until TalkBack says **\"Answer\"**, then **double-tap** the screen.",
+  "words": 41,
+  "secs": 9.44,
+  "model": "gemini-3.8-flash",
+  "auto_ok": false
+ },
+ {
+  "id": 7,
+  "q": "I swiped past the thing I wanted.",
+  "want": "Swipe left",
+  "answer": "**Swipe left with one finger** to move back to the previous item. Keep swiping left until you hear the item you want.",
+  "words": 22,
+  "secs": 5.07,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ },
+ {
+  "id": 8,
+  "q": "My screen went completely black but the phone is still talking.",
+  "want": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+  "answer": "You accidentally turned on the **\"Hide screen\"** feature (screen curtain). To turn your display back on:\n\n1. **Tap the screen with three fingers** to open the TalkBack menu. *(If that doesn’t work, swipe down and then immediately right in one smooth motion).*\n2. Swipe right until TalkBack says **\"Show screen.\"**\n3. **Double-tap** with one finger to select it. \n\nYour screen will turn back on immediately.",
+  "words": 65,
+  "secs": 25.83,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ },
+ {
+  "id": 9,
+  "q": "It is talking too fast and I can't understand it.",
+  "want": "Lower the speech rate in reading controls or settings",
+  "answer": "Here are the two easiest ways to slow it down:\n\n**Method 1: Use gestures**\n1. Swipe right with **three fingers** repeatedly until TalkBack says **\"Speech rate.\"**\n2. Swipe **down with one finger** to slow the speech down to a comfortable speed.\n\n**Method 2: Use Google Assistant**\n1. Say **\"Hey Google\"** (or hold down the power button).\n2. Say: **\"Speak slower\"** or **\"Open TalkBack settings.\"** From the settings menu, you can double-tap **\"Text-to-speech settings\"** and lower the **Speech rate** slider.",
+  "words": 79,
+  "secs": 31.85,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ },
+ {
+  "id": 11,
+  "q": "I want to turn this talking off for a minute.",
+  "want": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+  "answer": "Press and hold **both the Volume Up and Volume Down buttons** at the same time for **3 seconds**. \n\nTo turn it back on later, hold both volume buttons down again for 3 seconds. \n\n*(Alternative: You can also activate Google Assistant and say, \"Turn off TalkBack.\")*",
+  "words": 45,
+  "secs": 28.94,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ },
+ {
+  "id": 13,
+  "q": "I heard a notification but I can't open the notifications.",
+  "want": "Two-finger swipe down from the top, or swipe right then down",
+  "answer": "To open your notifications with TalkBack, try either of these methods:\n\n1. **TalkBack Gesture:** Swipe **right and then down** in one continuous motion (like an inverted \"L\").\n2. **Two-Finger Swipe:** Place **two fingers** at the very top edge of the screen and **swipe down** together.",
+  "words": 45,
+  "secs": 50.0,
+  "model": "gemini-3.8-flash",
+  "auto_ok": true
+ }
+]

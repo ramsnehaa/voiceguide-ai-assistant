@@ -1,0 +1,6 @@
+# For new_version.py, speech_new.py, spoken_session.py and gemini.py
+-r ../requirements.txt
+gtts
+pygame-ce
+python-dotenv
+pytest

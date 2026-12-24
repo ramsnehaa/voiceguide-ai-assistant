@@ -1,0 +1,542 @@
+[
+ {
+  "id": 1,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps docking and I can't make it stop.",
+  "errors": 1,
+  "words": 10
+ },
+ {
+  "id": 1,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps docking and I can't make it stop.",
+  "errors": 1,
+  "words": 10
+ },
+ {
+  "id": 1,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps stopping and I can't make it stop. My phone is trying to tie down my controller, but it just makes me so tired and I can't make it stop.",
+  "errors": 23,
+  "words": 10
+ },
+ {
+  "id": 2,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found WhatsApp but it won't open when I touch it.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 2,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found what's up but it won't open when I touch it.",
+  "errors": 2,
+  "words": 11
+ },
+ {
+  "id": 2,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found WhatsApp which it won't open when I touch it. It is talking to I find it on the internet. It is talking too fast. I found it on the internet.",
+  "errors": 22,
+  "words": 11
+ },
+ {
+  "id": 3,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "The list won't move down when I swipe up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 3,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "The list won't move down when I swipe up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 3,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "I just want to live down when I slide while I'm out of the kitchen. I find why I don't have a vacation when I dodge my garden. I find why I don't have a vacation when I dodge my garden. I want to be good in life.",
+  "errors": 45,
+  "words": 9
+ },
+ {
+  "id": 4,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an app and I can't go back.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 4,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an app and I can't go back.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 4,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an ab and I can't go back to the fish. I found it stored in it. I can't wish it was stuck on to my back and I can't go back to the fish.",
+  "errors": 28,
+  "words": 10
+ },
+ {
+  "id": 5,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the home screen but swiping up does nothing.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 5,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the home screen but swiping up does nothing.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 5,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the wall screen, but swiping up does nothing. I want to get back to the wall screen, but swiping up does nothing.",
+  "errors": 15,
+  "words": 14
+ },
+ {
+  "id": 6,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing then I can't pick up the call.",
+  "errors": 1,
+  "words": 11
+ },
+ {
+  "id": 6,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing and I can't pick up the call.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 6,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing and I can't pick up the phone. It is talking to us and I can't pick up the phone and it is just so it is talking too fast. I have not even asked that.",
+  "errors": 29,
+  "words": 11
+ },
+ {
+  "id": 7,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past the thing I wanted.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 7,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past the thing I wanted.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 7,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past the thing I wanted. I wanted to die by my side when I was too close to the sky. I swiped past the thing I wanted.",
+  "errors": 22,
+  "words": 7
+ },
+ {
+  "id": 8,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen went completely black but the phone is still talking.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 8,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen went completely black but the phone is still talking.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 8,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen went completely flat, but the phone is still docked. I won't stop it in my conversation without you. And when I talk to the computer, I won't do a private adventure.",
+  "errors": 24,
+  "words": 11
+ },
+ {
+  "id": 9,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 9,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 9,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it. I have to try to understand it. It is not my job. I want to crack the sanctions.",
+  "errors": 18,
+  "words": 10
+ },
+ {
+  "id": 10,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "The phone suddenly stopped talking to me.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 10,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "the phone suddenly stopped talking to me.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 10,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "I fight you like olvating that you are the only one that will never die",
+  "errors": 14,
+  "words": 7
+ },
+ {
+  "id": 11,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this talking off for a minute.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 11,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this docking off for a minute.",
+  "errors": 1,
+  "words": 10
+ },
+ {
+  "id": 11,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this talking off for a minute. Stop. I have to get the phone. I want to get the phone. I have to turn this off for a minute.",
+  "errors": 22,
+  "words": 10
+ },
+ {
+  "id": 12,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "When I swipe down it only reads one letter at a time.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 12,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "when I swipe down with only reads one letter at a time.",
+  "errors": 1,
+  "words": 12
+ },
+ {
+  "id": 12,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "I nice wipe down the whole door, and I'll just let her edit it. I'll just let her edit the whole door, but the genius does not block me. I'll just let her edit the whole door, and I'll...",
+  "errors": 37,
+  "words": 12
+ },
+ {
+  "id": 13,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification but I can't open the notifications.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 13,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification but I can't open the notifications.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 13,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification that I can't open the notifications. But I can't open the notifications. The whole of college, my husband's, I can't open the notification.",
+  "errors": 17,
+  "words": 10
+ },
+ {
+  "id": 14,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "The goal is finished but I can't hang up.",
+  "errors": 1,
+  "words": 9
+ },
+ {
+  "id": 14,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "The call is finished but I can't hang up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 14,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "I called it fast which I cant hide Yeah i typed Fast",
+  "errors": 10,
+  "words": 9
+ },
+ {
+  "id": 15,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold a button but it just clicks.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 15,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold a button but it just clicks.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 15,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold a button but it just clicks. Since I found a dot on the side of it, I will be using the dot on the side of it. I will use the dot on the side by the phone size.",
+  "errors": 33,
+  "words": 12
+ },
+ {
+  "id": 16,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I wanted to read the whole page without me swiping each time.",
+  "errors": 2,
+  "words": 13
+ },
+ {
+  "id": 16,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I wanted to read the whole page without me swiping each time.",
+  "errors": 2,
+  "words": 13
+ },
+ {
+  "id": 16,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I wanted to read the whole page without me swiping each time. I wanted to cry out of the church and with our white mind I was crying and I wanted to cry out of the gays.",
+  "errors": 27,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other app I was just using.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other app I was just using.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other app I was just using. My phone's dot on to my content. My phone is a talk and I can't be bothered to talk to you. I can't be bothered to talk to you.",
+  "errors": 29,
+  "words": 13
+ },
+ {
+  "id": 18,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice the gestures without breaking anything.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 18,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice the gestures without breaking anything.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 18,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice the gestures without bringing anything else. I'm stuck in stop-stop, and I can't make these dots, but I'm stuck in stop-stop. And I can't make these dots.",
+  "errors": 23,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "The music keeps playing and I can't pause it.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "The music keeps playing and I can't pause it.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "I use the word, I can't cause this to you. I have taught you the best about how I can't cause this notification. I have taught you the best about how I can't cause this notification.",
+  "errors": 33,
+  "words": 9
+ },
+ {
+  "id": 20,
+  "accent": "co.in",
+  "cond": "clean",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to swipe through when I can't find the button.",
+  "errors": 1,
+  "words": 14
+ },
+ {
+  "id": 20,
+  "accent": "co.in",
+  "cond": "steady5dB",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to swipe through and I can't find the button.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 20,
+  "accent": "co.in",
+  "cond": "babble5dB",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to describe through and I can't find the button. I want to address them with all the questions that I want to ask. I want to address them with all the questions that I want to ask.",
+  "errors": 29,
+  "words": 14
+ }
+]

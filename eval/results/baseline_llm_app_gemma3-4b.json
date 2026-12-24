@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "q": "My phone keeps talking and I can't make it stop.",
+  "want": "Tap once with two fingers, or touch the screen",
+  "answer": "Make sure WhatsApp is open.\nFind the microphone button.\nSay \"done\" when you hear it.\nPress and hold the microphone button.\nSpeak clearly into the microphone.\nRelease the microphone button to send.\nSay \"done\" after sending.\nYou should hear a sending sound.\nEnable TalkBack.\nOpen Settings.\nSay \"done\" when open.\nFind the Accessibility option and open it.\nSay \"done\" when open.",
+  "words": 61,
+  "secs": 17.042373418807983,
+  "auto_ok": false
+ },
+ {
+  "id": 2,
+  "q": "I found WhatsApp but it won't open when I touch it.",
+  "want": "Double tap",
+  "answer": "Make sure WhatsApp is open.\nGo to your home screen.\nSwipe right slowly and listen.\nSay \"done\" when you hear app names.\nStop when you hear \"WhatsApp\".\nSay \"done\" when you hear it.\nDouble tap to open it.\nSay \"done\" when it opens.\nYou should hear the chat screen.",
+  "words": 49,
+  "secs": 13.255571603775024,
+  "auto_ok": true
+ },
+ {
+  "id": 3,
+  "q": "The list won't move down when I swipe up.",
+  "want": "Swipe with two fingers",
+  "answer": "Make sure WhatsApp is open.\nSay \"done\" when WhatsApp is open.\nTurn TalkBack on and confirm.\nSay \"done\" after turning TalkBack on.\nSwipe right to move forward.\nSay \"done\" after trying to move forward.\nSwipe left to move back.\nSay \"done\" after trying to move back.\nDouble tap to select an item.\nSay \"done\" after trying to select.",
+  "words": 58,
+  "secs": 16.254517078399658,
+  "auto_ok": false
+ },
+ {
+  "id": 4,
+  "q": "I'm stuck inside an app and I can't go back.",
+  "want": "Two-finger swipe in from the side edge, or swipe down then left",
+  "answer": "Make sure TalkBack is on.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.\nWait for the sound.\nSpeak your command clearly.\nSay \"done\" after speaking.",
+  "words": 56,
+  "secs": 16.09925103187561,
+  "auto_ok": false
+ },
+ {
+  "id": 5,
+  "q": "I want to get back to the home screen but swiping up does nothing.",
+  "want": "Two-finger swipe up from the bottom, or swipe up then left",
+  "answer": "Make sure TalkBack is on and you are familiar with the basics.\nGo to home screen.\nSwipe up with two fingers to open search.\nSay \"done\" when open.\nType the app name.\nSay \"done\" after typing.\nSelect the app and open it.\nSay \"done\" when it opens.",
+  "words": 47,
+  "secs": 12.909334897994995,
+  "auto_ok": true
+ },
+ {
+  "id": 6,
+  "q": "My phone is ringing and I can't pick up the call.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure WhatsApp is open.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nYou should hear ringing.\nSwipe up on the screen.\nSay \"done\" when answered.\nYou will hear the call connect.",
+  "words": 33,
+  "secs": 11.41300082206726,
+  "auto_ok": false
+ },
+ {
+  "id": 7,
+  "q": "I swiped past the thing I wanted.",
+  "want": "Swipe left",
+  "answer": "Make sure WhatsApp is open.\nSay “done” when open.\nSwipe right to move forward.\nSay “done” after trying.\nSwipe left to move back.\nSay “done” after trying.",
+  "words": 27,
+  "secs": 10.295619010925293,
+  "auto_ok": true
+ },
+ {
+  "id": 8,
+  "q": "My screen went completely black but the phone is still talking.",
+  "want": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+  "answer": "Make sure WhatsApp is open.\nFind the microphone button.\nSay \"done\" when you hear it.\nPress and hold the microphone button.\nSpeak clearly into the microphone.\nRelease the microphone button to send.\nSay \"done\" after sending.\nListen for the sending sound.\nGo to the home screen.\nFind the Phone app by swiping right.\nSay \"done\" when you hear it.\nOpen the Phone app with a double tap.\nSay \"done\" when open.\nGo to contacts and choose a name.\nSay \"done\" when selected.\nFind TalkBack and open it.\nSay \"done\" when open.\nTurn TalkBack on and confirm.\nSay \"done\" after turning on.\nTalkBack will start speaking.\nLearn navigation basics with TalkBack.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select an item.\nSay \"done\" after trying.\nThe phone will",
+  "words": 141,
+  "secs": 33.91639184951782,
+  "auto_ok": false
+ },
+ {
+  "id": 9,
+  "q": "It is talking too fast and I can't understand it.",
+  "want": "Lower the speech rate in reading controls or settings",
+  "answer": "Make sure WhatsApp is open.\nSlow down TalkBack.\nSay \"done\" when you hear it.\nSwipe right to move forward slowly.\nSay \"done\" after trying.",
+  "words": 24,
+  "secs": 8.792701244354248,
+  "auto_ok": false
+ },
+ {
+  "id": 10,
+  "q": "The phone suddenly stopped talking to me.",
+  "want": "Hold both volume keys, say Hey Google turn on TalkBack, or two-finger tap to resume",
+  "answer": "Make sure WhatsApp is open.\nFind the microphone button.\nSay \"done\" when you hear it.\nPress and hold the microphone button.\nSpeak clearly into the microphone.\nRelease the microphone button to send.\nSay \"done\" after sending.\nYou should hear a sending sound.",
+  "words": 42,
+  "secs": 11.440365314483643,
+  "auto_ok": false
+ },
+ {
+  "id": 11,
+  "q": "I want to turn this talking off for a minute.",
+  "want": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+  "answer": "Make sure WhatsApp is open.\nFind \"TalkBack\" on the screen.\nSay \"done\" when you hear it.\nTurn TalkBack on and confirm.\nSay \"done\" after turning on.",
+  "words": 26,
+  "secs": 9.3722665309906,
+  "auto_ok": false
+ },
+ {
+  "id": 12,
+  "q": "When I swipe down it only reads one letter at a time.",
+  "want": "Change the reading control from characters",
+  "answer": "Make sure WhatsApp is open.\nSay \"done\" when open.\nTurn TalkBack on and confirm.\nSay \"done\" after turning on.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.\nSwipe up with two fingers to open search.\nSay \"done\" when open.\nType the app name.\nSay \"done\" after typing.\nSelect the app and open it.\nSay \"done\" when it opens.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nSwipe up on the screen.\nSay \"done\" when answered.",
+  "words": 94,
+  "secs": 24.755610466003418,
+  "auto_ok": false
+ },
+ {
+  "id": 13,
+  "q": "I heard a notification but I can't open the notifications.",
+  "want": "Two-finger swipe down from the top, or swipe right then down",
+  "answer": "Make sure WhatsApp is open.\nSwipe up with two fingers to open search.\nType the app name.\nSelect the app and open it.\nSay \"done\" when it opens.\nGo to home screen.\nSay \"done\" when ready.\nSwipe right slowly and listen.\nSay \"done\" when you hear app names.\nStop when you hear \"WhatsApp\".\nSay \"done\" when it opens.\nDouble tap to open it.\nSay \"done\" when it opens.\nYou should hear the chat screen.\nSwipe right and find a contact name.\nSay \"done\" when you hear it.\nDouble tap to open the chat.\nSay \"done\" when it opens.\nFind the message box and double tap.\nSay \"done\" when ready to type.\nType your message.\nSay \"done\" when finished.\nFind \"Send\" and double tap.\nSay \"done\" after sending.\nYou will hear a send sound.",
+  "words": 133,
+  "secs": 31.072531700134277,
+  "auto_ok": false
+ },
+ {
+  "id": 14,
+  "q": "The call is finished but I can't hang up.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure WhatsApp is open.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nYou should hear ringing.\nSwipe up on the screen.\nSay \"done\" when answered.\nYou will hear the call connect.",
+  "words": 33,
+  "secs": 10.829263925552368,
+  "auto_ok": false
+ },
+ {
+  "id": 15,
+  "q": "I have to press and hold a button but it just clicks.",
+  "want": "Double tap and hold",
+  "answer": "Make sure TalkBack is open.\nSay \"done\" when open.\nTurn it on and confirm.\nSay \"done\" after turning on.\nTalkBack will start speaking.\nLearn navigation basics.\nTalkBack is on.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.\nPhone will speak items as you move.\nSearch for any app.\nGo to home screen.\nSay \"done\" when ready.\nSwipe up with two fingers to open search.\nSay \"done\" when open.\nType the app name.\nSay \"done\" after typing.\nSelect the app and open it.\nSay \"done\" when it opens.\nUse voice to control phone.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.\nWait for the sound.\nSpeak your command clearly.\nSay \"done\" after speaking.",
+  "words": 135,
+  "secs": 35.22291660308838,
+  "auto_ok": false
+ },
+ {
+  "id": 16,
+  "q": "I want it to read the whole page without me swiping each time.",
+  "want": "Triple tap with two fingers, or Read from focused item in the TalkBack menu",
+  "answer": "Make sure TalkBack is open.\nSay \"done\" when TalkBack is open.\nTurn TalkBack on and confirm.\nSay \"done\" after turning TalkBack on.\nTalkBack will start speaking.\nLearn navigation basics.\nTalkBack is on.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.\nUse voice to control the phone.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.\nWait for the sound.\nSpeak your command clearly.\nSay \"done\" after speaking.\nAssistant will reply with voice.\nEnable TalkBack.\nOpen Settings.\nSay \"done\" when open.\nFind \"Accessibility\" and open it.\nSay \"done\" when open.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nYou should hear ringing.\nAnswer incoming call.\nPhone is",
+  "words": 129,
+  "secs": 36.48690366744995,
+  "auto_ok": false
+ },
+ {
+  "id": 17,
+  "q": "I want to go back to the other app I was just using.",
+  "want": "Two-finger swipe up from the bottom and hold, or swipe left then up",
+  "answer": "Make sure WhatsApp is open.\nSwipe left to move back.\nSay “done” after trying.",
+  "words": 14,
+  "secs": 7.849084138870239,
+  "auto_ok": false
+ },
+ {
+  "id": 18,
+  "q": "I want to practise the gestures without breaking anything.",
+  "want": "Tap with four fingers for practice, or open the tutorial in TalkBack settings",
+  "answer": "Make sure WhatsApp is open.\nSay \"done\" when open.\nTurn it on and confirm.\nSay \"done\" after turning on.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.\nFind \"Microphone button\".\nSay \"done\" when you hear it.\nPress and hold, then speak clearly.\nRelease to send.\nSay \"done\" after sending.\nFind \"Phone\" by swiping right.\nSay \"done\" when you hear it.\nOpen it with a double tap.\nSay \"done\" when open.\nGo to contacts and choose a name.\nSay \"done\" when selected.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nSwipe up on the screen.\nSay \"done\" when answered.\nSwipe down on the screen.\nSay \"done\" when rejected.",
+  "words": 126,
+  "secs": 37.79957389831543,
+  "auto_ok": false
+ },
+ {
+  "id": 19,
+  "q": "The music keeps playing and I can't pause it.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure TalkBack is open.\nSay \"done\" when TalkBack is open.\nTurn TalkBack on and confirm.\nSay \"done\" after turning on TalkBack.\nTalkBack will start speaking.\nLearn navigation basics.\nTalkBack is on.\nSwipe right to move forward.\nSay \"done\" after trying to move forward.\nSwipe left to move back.\nSay \"done\" after trying to move back.\nDouble tap to select.\nSay \"done\" after trying to select.\nFind \"Call\" and double tap.\nSay \"done\" when calling.\nYou should hear ringing.\nAnswer incoming call.\nPhone is ringing.\nSwipe up on the screen.\nSay \"done\" when answered.\nYou will hear the call connect.\nReject incoming call.\nPhone is ringing.\nSwipe down on the screen.\nSay \"done\" when rejected.\nCall will stop ringing.\nUse voice to control phone.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it",
+  "words": 136,
+  "secs": 37.63677191734314,
+  "auto_ok": false
+ },
+ {
+  "id": 20,
+  "q": "There are too many things to swipe through and I can't find the button.",
+  "want": "Drag one finger around the screen, or use screen search",
+  "answer": "Make sure WhatsApp is open.\nSay \"done\" when open.\nTurn it on and confirm.\nSay \"done\" after turning on.\nTalkBack will start speaking.\nSwipe right to move forward.\nSay \"done\" after trying.\nSwipe left to move back.\nSay \"done\" after trying.\nDouble tap to select.\nSay \"done\" after trying.",
+  "words": 49,
+  "secs": 17.532129049301147,
+  "auto_ok": false
+ }
+]

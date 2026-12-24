@@ -1,0 +1,9 @@
+# Python 3.12. Only needed to repeat the OLD app's baseline.
+langchain==0.3.25
+langchain-community==0.3.24
+faiss-cpu==1.13.2
+sentence-transformers==3.4.1
+openai-whisper==20250625
+pygame==2.6.1
+gtts==2.5.4
+python-dotenv==1.1.0

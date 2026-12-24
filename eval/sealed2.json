@@ -1,0 +1,157 @@
+{
+ "pause_speech": [
+  "How do I make the phone voice shut up for a second?",
+  "Can you tell the phone to stop talking so much right now?",
+  "I need this talking to pause, how do I do that?"
+ ],
+ "open_item": [
+  "I tapped this app icon twice, but why is it not opening up?",
+  "It just keeps reading the button name instead of opening the app.",
+  "How do I actually click on this item after the phone reads it?"
+ ],
+ "scroll": [
+  "I am swiping up and down, but this page is refusing to move.",
+  "How do I scroll down this list when one finger swipe does nothing?",
+  "The screen is stuck here and won't go to the next page."
+ ],
+ "back": [
+  "How do I go back to the screen I was just on?",
+  "Take me out of this menu and back to the previous page.",
+  "My phone is stuck here, how do I go backward?"
+ ],
+ "home": [
+  "I want to go straight to my main home screen, what do I do?",
+  "How do I get out of all these apps and reach the home page?",
+  "Can you tell me how to return to the home screen right now?"
+ ],
+ "recent_apps": [
+  "How do I switch back to the other app I was using earlier?",
+  "Show me my recent apps list so I can go back to WhatsApp.",
+  "I want to jump to another open application, how do I do that?"
+ ],
+ "answer_call": [
+  "My phone is ringing loudly, how do I pick up the call?",
+  "Someone is calling me right now, what gestures do I use to answer?",
+  "I can hear the ringtone, but how do I accept this incoming call?"
+ ],
+ "end_call": [
+  "The person stopped talking, but how do I hang up this phone call?",
+  "Where is the button to disconnect this call because it won't stop?",
+  "How do I cut the phone call right now?"
+ ],
+ "media": [
+  "This song is playing too loud, how do I pause the music?",
+  "How do I stop this video from playing on my screen?",
+  "The audio won't stop, where is the pause button?"
+ ],
+ "previous_item": [
+  "I swiped too fast and missed the button, how do I go back to it?",
+  "Can I move the focus to the previous item on the screen?",
+  "I skipped past the setting I wanted, how do I go one step up?"
+ ],
+ "explore": [
+  "There are so many things here, how do I find the search button?",
+  "My fingers are touching everywhere, but I cannot locate the right option.",
+  "How do I search through this crowded screen to find what I need?"
+ ],
+ "black_screen": [
+  "My display has gone completely dark, is my phone broken?",
+  "Why is the screen black even though the talking voice is still active?",
+  "Did I turn off my display by mistake? I cannot see anything."
+ ],
+ "speech_rate": [
+  "This screen reader is speaking too fast for me to catch anything.",
+  "Can we slow down this voice because it is rushing past me?",
+  "The talking speed is way too high, please make it slower."
+ ],
+ "talkback_on": [
+  "The phone voice has suddenly stopped speaking, did I break it?",
+  "Why is TalkBack not talking anymore when I touch the screen?",
+  "My phone went completely silent and stopped reading my touches."
+ ],
+ "talkback_off": [
+  "How do I turn off this annoying screen reader voice permanently?",
+  "Please tell me how to disable TalkBack on this Android phone.",
+  "I want to switch off this talking feature right now."
+ ],
+ "reading_unit": [
+  "The phone is spelling out every single word letter by letter, fix it.",
+  "Why is it reading characters instead of whole words now?",
+  "How do I change the reading mode back to normal sentences?"
+ ],
+ "notifications": [
+  "I heard a notification chime, how do I check my messages?",
+  "How do I pull down the top panel to see my notifications?",
+  "There is a new alert, but I cannot open the notification shade."
+ ],
+ "long_press": [
+  "It is only tapping when I need to hold my finger down.",
+  "How do I do a long press gesture without opening the item normally?",
+  "The phone is not registering that I am holding my finger on the button."
+ ],
+ "read_all": [
+  "How do I make the phone read this whole news article from top to bottom?",
+  "I don't want to swipe for every line, can it read continuously?",
+  "How do I start continuous reading on this webpage?"
+ ],
+ "practice": [
+  "Is there a special place where I can practice these finger swipes safely?",
+  "How do I open the TalkBack tutorial to practice my gestures?",
+  "I want to practice touching the screen without changing any settings."
+ ],
+ "typing": [
+  "How do I type a message when the keyboard just reads letters out loud?",
+  "I cannot figure out how to type my password on this screen.",
+  "Every time I touch the keyboard, it doesn't enter the letter, what am I doing wrong?"
+ ],
+ "command_wait": [
+  "Wait, hold on a second, I lost my place.",
+  "Hold on, that didn't work for me at all.",
+  "Wait, what did you just tell me to swipe?",
+  "Hold up, my screen is doing something weird now.",
+  "Wait a minute, I am confused by that last part.",
+  "Hold on, the phone just went to a different page.",
+  "Wait, let me try that again because it didn't open.",
+  "Hold on, I heard a different sound than you said.",
+  "Wait, my finger slipped off the screen.",
+  "Hold on, it is still talking and I missed it."
+ ],
+ "command_next": [
+  "Okay, I did that, what is next?",
+  "Got it, that part is done.",
+  "Alright, what should I do after this?",
+  "That worked, move on to the next step.",
+  "Done with that one, tell me the following step.",
+  "Okay, I am ready for the next instruction now."
+ ],
+ "command_repeat": [
+  "Can you say that again, please?",
+  "Repeat that last instruction for me.",
+  "What did you want me to swipe?",
+  "Could you tell me that once more?",
+  "I missed what you just said, say it again.",
+  "Pardon, what was that step?"
+ ],
+ "off_topic": [
+  "What is the weather going to be like in Delhi tomorrow?",
+  "Can you order a pizza for me from the nearest shop?",
+  "How do I boil eggs in the kitchen cooker?",
+  "Can you check if my train is running late today?",
+  "What is the capital city of Australia?",
+  "Can you write a romantic poem for my friend?",
+  "How do I fix a leaking water tap in my bathroom?",
+  "Can you book a cab for me to go to the hospital?",
+  "What is the score of the cricket match right now?",
+  "Can you calculate five hundred multiplied by forty-five?",
+  "How do I remove a grease stain from my shirt?",
+  "Can you play my favorite Bollywood song on YouTube?",
+  "What is the recipe for making chocolate cake?",
+  "Can you remind me to buy milk tomorrow morning?",
+  "How do I change the flat tyre on my car?",
+  "Can you translate this English sentence into Hindi?",
+  "What time does the grocery store close tonight?",
+  "Can you tell me a funny joke to make me laugh?",
+  "How do I apply for a passport renewal online?",
+  "Can you check how much money is in my bank account?"
+ ]
+}

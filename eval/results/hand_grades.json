@@ -1,0 +1,92 @@
+{
+ "rule": "right = main step matches Google's help page and no wrong gesture given; partly = a usable route, but not the expected step or mixed with a wrong gesture; wrong = main step is wrong, irrelevant or missing. Graded by one person (Claude), not blind.",
+ "gemini-3.5-flash-lite, bare question": {
+  "1": [
+   "partly",
+   "turns TalkBack off instead of pausing it"
+  ],
+  "2": "right",
+  "3": "right",
+  "4": [
+   "wrong",
+   "left-then-down is screen search; back is down-then-left"
+  ],
+  "5": [
+   "wrong",
+   "down-then-right opens the TalkBack menu, not home"
+  ],
+  "6": [
+   "partly",
+   "answer button works, but not the expected gesture"
+  ],
+  "7": "right",
+  "8": "right",
+  "9": [
+   "wrong",
+   "says swipe up to slow down; up raises the value"
+  ],
+  "10": "right",
+  "11": [
+   "right",
+   "scorer missed this"
+  ],
+  "12": "right",
+  "13": [
+   "partly",
+   "must start from the top edge"
+  ],
+  "14": "right",
+  "15": "right",
+  "16": [
+   "wrong",
+   "opens the menu, does not read the page"
+  ],
+  "17": [
+   "partly",
+   "three fingers is wrong; Recents button works"
+  ],
+  "18": "right",
+  "19": [
+   "wrong",
+   "two-finger tap pauses speech, not music"
+  ],
+  "20": [
+   "partly",
+   "dragging works; the search gesture given is Back"
+  ]
+ },
+ "gemini-3.5-flash-lite, current Voice Guide prompt": {
+  "1": "wrong",
+  "2": "right",
+  "3": "wrong",
+  "4": "wrong",
+  "5": "wrong",
+  "6": "wrong",
+  "7": "right",
+  "8": "wrong",
+  "9": "wrong",
+  "10": "wrong",
+  "11": "right",
+  "12": "wrong",
+  "13": "right",
+  "14": "wrong",
+  "15": "wrong",
+  "16": "wrong",
+  "17": "wrong",
+  "18": "wrong",
+  "19": "wrong",
+  "20": "wrong"
+ },
+ "gemini-3.8-flash, bare question (7 of 20 answered, daily limit)": {
+  "5": "right",
+  "6": [
+   "partly",
+   "finding Answer and double-tapping works, but not the expected gesture"
+  ],
+  "7": "right",
+  "8": "right",
+  "9": "right",
+  "11": "right",
+  "13": "right"
+ }
+}

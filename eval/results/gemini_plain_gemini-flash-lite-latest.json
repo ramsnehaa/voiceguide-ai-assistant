@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "q": "My phone keeps talking and I can't make it stop.",
+  "want": "Tap once with two fingers, or touch the screen",
+  "answer": "Press and hold the **Volume Up** and **Volume Down** buttons at the same time for about 3 seconds. You should feel a vibration, and TalkBack will turn off.",
+  "words": 28,
+  "secs": 1.17,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 2,
+  "q": "I found WhatsApp but it won't open when I touch it.",
+  "want": "Double tap",
+  "answer": "With TalkBack, a single touch just reads the item. \n\nTo open WhatsApp, **double-tap anywhere on the screen** while the WhatsApp icon is highlighted.",
+  "words": 23,
+  "secs": 1.17,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 3,
+  "q": "The list won't move down when I swipe up.",
+  "want": "Swipe with two fingers",
+  "answer": "To scroll down a list, use a **two-finger swipe up** gesture. \n\nIf that doesn't work, try tapping the first item on the screen to move your focus, then try the two-finger swipe up again.",
+  "words": 34,
+  "secs": 3.51,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 4,
+  "q": "I'm stuck inside an app and I can't go back.",
+  "want": "Two-finger swipe in from the side edge, or swipe down then left",
+  "answer": "Use the **Back gesture**: Quickly swipe **left then down** in one motion. \n\nIf that doesn't work, press your phone's physical **Home button** (or swipe up from the bottom edge of the screen and hold) to exit the app completely.",
+  "words": 39,
+  "secs": 9.18,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 5,
+  "q": "I want to get back to the home screen but swiping up does nothing.",
+  "want": "Two-finger swipe up from the bottom, or swipe up then left",
+  "answer": "Use the **Home** gesture: swipe **down then right** in one quick motion, then lift your finger. \n\nAlternatively, if your phone has navigation buttons at the bottom of the screen, tap the middle **Home** button.",
+  "words": 34,
+  "secs": 6.25,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 6,
+  "q": "My phone is ringing and I can't pick up the call.",
+  "want": "Double tap with two fingers",
+  "answer": "**Swipe up with two fingers.** \n\nIf that doesn't work, **double-tap** the \"Answer\" button on your screen.",
+  "words": 16,
+  "secs": 5.45,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 7,
+  "q": "I swiped past the thing I wanted.",
+  "want": "Swipe left",
+  "answer": "Swipe left to go back to the previous item.",
+  "words": 9,
+  "secs": 6.06,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 8,
+  "q": "My screen went completely black but the phone is still talking.",
+  "want": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+  "answer": "You have activated TalkBack's **Screen Curtain**, which turns off the display for privacy. \n\nTo turn the screen back on:\n1. Swipe down then right in one motion to open the TalkBack menu.\n2. Swipe right until you hear \"Screen curtain,\" then double-tap. \n\n*(Alternative: Press and hold both Volume keys together for 3 seconds to toggle accessibility shortcuts, depending on your settings).*",
+  "words": 61,
+  "secs": 6.13,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 9,
+  "q": "It is talking too fast and I can't understand it.",
+  "want": "Lower the speech rate in reading controls or settings",
+  "answer": "Use TalkBack's **verbosity settings** or **gestures** to slow it down:\n\n1. Swipe **down then right** in one motion to open the TalkBack menu.\n2. Swipe **right** until you hear \"Speech rate,\" then double-tap.\n3. Swipe **up** to make the voice slower.",
+  "words": 41,
+  "secs": 1.39,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 10,
+  "q": "The phone suddenly stopped talking to me.",
+  "want": "Hold both volume keys, say Hey Google turn on TalkBack, or two-finger tap to resume",
+  "answer": "Press and hold **both volume keys** simultaneously for about 3 seconds to toggle TalkBack back on.",
+  "words": 16,
+  "secs": 5.51,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 11,
+  "q": "I want to turn this talking off for a minute.",
+  "want": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+  "answer": "Press and hold both the **Volume Up** and **Volume Down** keys at the same time for 3 seconds to toggle TalkBack off. (You may feel a vibration when it turns off).",
+  "words": 31,
+  "secs": 1.3,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 12,
+  "q": "When I swipe down it only reads one letter at a time.",
+  "want": "Change the reading control from characters",
+  "answer": "You are in **Character reading mode**. \n\nTo fix this, swipe **up and down in a single motion** (like a square gesture, or repeatedly swipe up) to cycle through the reading controls until it says **\"Lines\"** or **\"Default.\"** Then, swiping down will read line-by-line or item-by-item.",
+  "words": 45,
+  "secs": 5.41,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 13,
+  "q": "I heard a notification but I can't open the notifications.",
+  "want": "Two-finger swipe down from the top, or swipe right then down",
+  "answer": "Swipe down with **two fingers** from anywhere on the screen to open the notification panel. Double-tap to open the notification you heard.",
+  "words": 22,
+  "secs": 2.28,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 14,
+  "q": "The call is finished but I can't hang up.",
+  "want": "Double tap with two fingers",
+  "answer": "Double-tap anywhere on the screen with **two fingers**. This is the TalkBack gesture to play/pause media or answer/end calls.",
+  "words": 19,
+  "secs": 4.7,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 15,
+  "q": "I have to press and hold a button but it just clicks.",
+  "want": "Double tap and hold",
+  "answer": "Double-tap and hold the screen without lifting your finger on the second tap until you hear a sound or vibration.",
+  "words": 20,
+  "secs": 5.24,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 16,
+  "q": "I want it to read the whole page without me swiping each time.",
+  "want": "Triple tap with two fingers, or Read from focused item in the TalkBack menu",
+  "answer": "To read the whole page continuously from your current location, use this gesture:\n\n*   **Swipe down and then right** in one quick motion.\n\nTo stop the reading, tap the screen once.",
+  "words": 31,
+  "secs": 5.52,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 17,
+  "q": "I want to go back to the other app I was just using.",
+  "want": "Two-finger swipe up from the bottom and hold, or swipe left then up",
+  "answer": "Depending on your phone:\n\n*   **Gesture:** Swipe up and hold with three fingers to open the Recent Apps screen, then swipe left or right to find your previous app and double-tap to open it.\n*   **Buttons:** Tap the **Recents** button (usually a square at the bottom of the screen), then find and double-tap your previous app. \n*   **Two-button navigation:** Swipe up from the bottom and hold.",
+  "words": 66,
+  "secs": 5.77,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 18,
+  "q": "I want to practise the gestures without breaking anything.",
+  "want": "Tap with four fingers for practice, or open the tutorial in TalkBack settings",
+  "answer": "Use the **TalkBack Tutorial**. \n\n1. Open phone **Settings**.\n2. Go to **Accessibility** > **TalkBack**.\n3. Select **TalkBack tutorial and help**.\n4. Practise gestures safely inside the tutorial without affecting your phone.",
+  "words": 31,
+  "secs": 1.07,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 19,
+  "q": "The music keeps playing and I can't pause it.",
+  "want": "Double tap with two fingers",
+  "answer": "Tap the screen with **two fingers** at the same time. This gesture pauses and plays media in most apps.",
+  "words": 19,
+  "secs": 6.39,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 20,
+  "q": "There are too many things to swipe through and I can't find the button.",
+  "want": "Drag one finger around the screen, or use screen search",
+  "answer": "Use these three shortcuts to find the button faster:\n\n1. **Local Context Menus:** Swipe **up then right** (or down then right) with one finger to open a menu of shortcuts like \"Buttons\" or \"Links,\" then swipe left/right to jump between them.\n2. **Screen Search:** Use the TalkBack search feature (swipe down then left) and type or say the button's name.\n3. **Explore by Touch:** Hold your finger on the screen and drag it around until you hear the button, rather than swiping through every item.",
+  "words": 85,
+  "secs": 6.78,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ }
+]

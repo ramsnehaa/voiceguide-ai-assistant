@@ -1,0 +1,542 @@
+[
+ {
+  "id": 1,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps talking and I can't make it stop.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 1,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps talking and I can't make it stop.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 1,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "My phone keeps talking and I can't make it stop.",
+  "heard": "My phone keeps talking and I can't make it stop. My phone is just hanging. I can't, I can't, I can't go back. My phone is just hanging. I can't, I can't go back.",
+  "errors": 24,
+  "words": 10
+ },
+ {
+  "id": 2,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found what's app, but it won't open when I touch it.",
+  "errors": 2,
+  "words": 11
+ },
+ {
+  "id": 2,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found WhatsApp, but it won't open when I touch it.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 2,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I found WhatsApp but it won't open when I touch it.",
+  "heard": "I found what's out, but it won't open when I touch it. I want it to go nice and clean up and nice locations. I can't tell when the greatest time I've ever left out.",
+  "errors": 25,
+  "words": 11
+ },
+ {
+  "id": 3,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "The list won't move down when I swipe up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 3,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "The list won't move down when I swipe up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 3,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "The list won't move down when I swipe up.",
+  "heard": "The list won't be down when I swipe up. My dad's ringing. I can't hear anything. I can't hear anything. I can't hear anything.",
+  "errors": 16,
+  "words": 9
+ },
+ {
+  "id": 4,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an app and I can't go back.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 4,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an app and I can't go back.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 4,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I'm stuck inside an app and I can't go back.",
+  "heard": "I'm stuck inside an ab, and I can't go back. I'm stuck inside an ab, and I can't go to the bookstore, and I can't go to the bookstore, and I can't go to the bookstore.",
+  "errors": 27,
+  "words": 10
+ },
+ {
+  "id": 5,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the home screen but swiping up does nothing.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 5,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the home screen, but swiping up does nothing.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 5,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I want to get back to the home screen but swiping up does nothing.",
+  "heard": "I want to get back to the home screen, but swiping up does not mean it's going on a cat or a cat. I just did what I was saying. I'm not going to get back to my right part of this.",
+  "errors": 29,
+  "words": 14
+ },
+ {
+  "id": 6,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing and I can't pick up the call.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 6,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing and I can't pick up the call.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 6,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "My phone is ringing and I can't pick up the call.",
+  "heard": "My phone is ringing and I can't pick up the call. I will have to go back to my phone and let her at a time. I will have to go back to my phone and let her at a time.",
+  "errors": 30,
+  "words": 11
+ },
+ {
+  "id": 7,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past the thing I wanted.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 7,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past the thing I wanted.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 7,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I swiped past the thing I wanted.",
+  "heard": "I swiped past a thing I wanted. But it wasn't turned out, it swiped out. But it wasn't turned out. I found the list out.",
+  "errors": 19,
+  "words": 7
+ },
+ {
+  "id": 8,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen went completely black, but the phone is still talking.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 8,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen went completely black, but the phone is still talking.",
+  "errors": 0,
+  "words": 11
+ },
+ {
+  "id": 8,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "My screen went completely black but the phone is still talking.",
+  "heard": "My screen is completely black, but the phone is still talking. I don't want to talk to you. I don't want to talk to you. I don't want to talk to you. I can't make it stop.",
+  "errors": 27,
+  "words": 11
+ },
+ {
+  "id": 9,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 9,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 9,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "It is talking too fast and I can't understand it.",
+  "heard": "It is talking too fast and I can't understand it.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 10,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "The phone suddenly stopped talking to me.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 10,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "The phone suddenly stopped talking to me.",
+  "errors": 0,
+  "words": 7
+ },
+ {
+  "id": 10,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "The phone suddenly stopped talking to me.",
+  "heard": "The phone suddenly stopped talking to me. I'm sorry, I'm sorry, I'm sorry, I'm sorry. I'm sorry, I'm sorry, I'm sorry. I'm sorry, I'm sorry, I'm sorry.",
+  "errors": 20,
+  "words": 7
+ },
+ {
+  "id": 11,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this talking off for a minute.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 11,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this talking off for a minute.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 11,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I want to turn this talking off for a minute.",
+  "heard": "I want to turn this talking off for a minute still. My family is turning back to my childhood. It's so bad that my son is not talking to me and I can't take that back.",
+  "errors": 26,
+  "words": 10
+ },
+ {
+  "id": 12,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "When I swipe down it only reads one letter at a time.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 12,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "When I swipe down it only reads one letter at a time.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 12,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "When I swipe down it only reads one letter at a time.",
+  "heard": "When I swipe down, it only reads one letter at a time. I only try to talk and I can't apologize without using it on my channel. And I can't apologize.",
+  "errors": 19,
+  "words": 12
+ },
+ {
+  "id": 13,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification but I can't open the notifications.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 13,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification, but I can't open the notifications.",
+  "errors": 0,
+  "words": 10
+ },
+ {
+  "id": 13,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I heard a notification but I can't open the notifications.",
+  "heard": "I heard a notification, but I can't open the notification. But I can't open the call. The call is really weird, but I can't, I can't. I want it to be...",
+  "errors": 22,
+  "words": 10
+ },
+ {
+  "id": 14,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "The call is finished but I can't hang up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 14,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "The call is finished, but I can't hang up.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 14,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "The call is finished but I can't hang up.",
+  "heard": "The call is finished but I can't hang out. I swiped past, I think around the world just. I don't really know when I touch it. I want to try and walk past it with you.",
+  "errors": 28,
+  "words": 9
+ },
+ {
+  "id": 15,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold a button but it just clicks.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 15,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold a button, but it just clicks.",
+  "errors": 0,
+  "words": 12
+ },
+ {
+  "id": 15,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I have to press and hold a button but it just clicks.",
+  "heard": "I have to press and hold the button, but it just clicked. I suddenly stopped. I swear. But it was her and I was not. I thought she'd die. I found the Lizard to...",
+  "errors": 24,
+  "words": 12
+ },
+ {
+  "id": 16,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I want it to read the whole page without me swiping each time.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 16,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I want it to read the whole page without me swiping each time.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 16,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I want it to read the whole page without me swiping each time.",
+  "heard": "I wanted to read the whole page without me swiping each time. I read the entire page, but I've read it in my own way. I can't pick up the correct answers.",
+  "errors": 22,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other app I was just using.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other app I was just using.",
+  "errors": 0,
+  "words": 13
+ },
+ {
+  "id": 17,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I want to go back to the other app I was just using.",
+  "heard": "I want to go back to the other half, I was just using it. My face is ringing and I can't hear it. I can't hear it. I was just reading the night of the patient.",
+  "errors": 24,
+  "words": 13
+ },
+ {
+  "id": 18,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice the gestures without breaking anything.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 18,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice the gestures without breaking anything.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 18,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "I want to practise the gestures without breaking anything.",
+  "heard": "I want to practice gestures without breaking anything. My son can't die just when I can't go back. But the first time I stopped writing to him, I can't go back. I can't stop.",
+  "errors": 27,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "The music keeps playing and I can't pause it.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "The music keeps playing and I can't pause it.",
+  "errors": 0,
+  "words": 9
+ },
+ {
+  "id": 19,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "The music keeps playing and I can't pause it.",
+  "heard": "The music is played and I can't play it.",
+  "errors": 3,
+  "words": 9
+ },
+ {
+  "id": 20,
+  "accent": "co.uk",
+  "cond": "clean",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to swipe through and I can't find the button.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 20,
+  "accent": "co.uk",
+  "cond": "steady5dB",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to swipe through and I can't find the button.",
+  "errors": 0,
+  "words": 14
+ },
+ {
+  "id": 20,
+  "accent": "co.uk",
+  "cond": "babble5dB",
+  "ref": "There are too many things to swipe through and I can't find the button.",
+  "heard": "There are too many things to swipe through and I can't find the button. I'm the one who turned off the gem in it. I just wanted to turn this time. I had to turn off the gem in it.",
+  "errors": 26,
+  "words": 14
+ }
+]

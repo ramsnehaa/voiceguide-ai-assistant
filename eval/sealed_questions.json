@@ -1,0 +1,254 @@
+[
+ [
+  "Can you turn the voice down for a second?",
+  "pause_speech"
+ ],
+ [
+  "I need a moment of silence please.",
+  "pause_speech"
+ ],
+ [
+  "Could you make it quiet for just a bit?",
+  "pause_speech"
+ ],
+ [
+  "I can't tap it, it just says the name but doesn't work.",
+  "open_item"
+ ],
+ [
+  "Maybe I need to hold it longer or press harder.",
+  "open_item"
+ ],
+ [
+  "Can you tell me what this button is for again?",
+  "open_item"
+ ],
+ [
+  "I can't scroll down, it's stuck.",
+  "scroll"
+ ],
+ [
+  "Maybe I'm touching the wrong spot.",
+  "scroll"
+ ],
+ [
+  "Can you help me move this page?",
+  "scroll"
+ ],
+ [
+  "I can't see where the button is.",
+  "back"
+ ],
+ [
+  "Can you tell me how to go back?",
+  "back"
+ ],
+ [
+  "Where is the screen I was on?",
+  "back"
+ ],
+ [
+  "I can't find the screen where I start my phone.",
+  "home"
+ ],
+ [
+  "Where is the button that takes me back to the main menu?",
+  "home"
+ ],
+ [
+  "How do I get to the place where all my apps are?",
+  "home"
+ ],
+ [
+  "I need to go back to the other app I was using.",
+  "recent_apps"
+ ],
+ [
+  "Can you help me find the app I had open before?",
+  "recent_apps"
+ ],
+ [
+  "Where is the app I was just in?",
+  "recent_apps"
+ ],
+ [
+  "I can't see who is calling, can you help me?",
+  "answer_call"
+ ],
+ [
+  "The phone is ringing, but I don't know how to answer.",
+  "answer_call"
+ ],
+ [
+  "Can you tell me who is on the phone?",
+  "answer_call"
+ ],
+ [
+  "I can't hang up the call, help.",
+  "end_call"
+ ],
+ [
+  "The button isn't working, can you help?",
+  "end_call"
+ ],
+ [
+  "How do I stop the call?",
+  "end_call"
+ ],
+ [
+  "The sound is still going, can you stop it?",
+  "media"
+ ],
+ [
+  "I can't make the music stop by myself.",
+  "media"
+ ],
+ [
+  "Help me turn off the video noise.",
+  "media"
+ ],
+ [
+  "I passed the thing I wanted by accident.",
+  "previous_item"
+ ],
+ [
+  "Can you help me find it again?",
+  "previous_item"
+ ],
+ [
+  "I'm not sure where I went wrong.",
+  "previous_item"
+ ],
+ [
+  "I can't find the button you want me to press.",
+  "explore"
+ ],
+ [
+  "Can you tell me where to touch on the screen?",
+  "explore"
+ ],
+ [
+  "I'm looking but everything looks the same.",
+  "explore"
+ ],
+ [
+  "The screen is dark, but I can hear the phone.",
+  "black_screen"
+ ],
+ [
+  "Can you tell me what's wrong with my phone?",
+  "black_screen"
+ ],
+ [
+  "I can't see the screen, but the voice is working.",
+  "black_screen"
+ ],
+ [
+  "The voice is going too quick, I can't keep up.",
+  "speech_rate"
+ ],
+ [
+  "Can you slow it down so I can hear better?",
+  "speech_rate"
+ ],
+ [
+  "I'm confused, can you repeat that part again?",
+  "speech_rate"
+ ],
+ [
+  "My phone isn't talking anymore.",
+  "talkback_on"
+ ],
+ [
+  "It stopped reading what I type.",
+  "talkback_on"
+ ],
+ [
+  "I can't hear it, and it won't speak.",
+  "talkback_on"
+ ],
+ [
+  "I can't hear my phone ringing anymore.",
+  "talkback_off"
+ ],
+ [
+  "How do I stop the phone from making noise?",
+  "talkback_off"
+ ],
+ [
+  "Can you turn off the voice on my phone?",
+  "talkback_off"
+ ],
+ [
+  "This phone shows only letters, not words.",
+  "reading_unit"
+ ],
+ [
+  "I can't read what's on the screen.",
+  "reading_unit"
+ ],
+ [
+  "Can you help me understand this?",
+  "reading_unit"
+ ],
+ [
+  "I can't see where the notification is.",
+  "notifications"
+ ],
+ [
+  "It's not working, I tried touching it.",
+  "notifications"
+ ],
+ [
+  "Can you help me find the message?",
+  "notifications"
+ ],
+ [
+  "I can't hold the button, it just clicks.",
+  "long_press"
+ ],
+ [
+  "Can you help me press it longer?",
+  "long_press"
+ ],
+ [
+  "It doesn't stay down when I touch it.",
+  "long_press"
+ ],
+ [
+  "I can't see, so I need you to read everything.",
+  "read_all"
+ ],
+ [
+  "Please read from the top without moving my fingers.",
+  "read_all"
+ ],
+ [
+  "Can you read the whole page slowly, one part at a time?",
+  "read_all"
+ ],
+ [
+  "I can't find the button to turn the screen on.",
+  "practice"
+ ],
+ [
+  "Can you tell me where to tap to make it brighter?",
+  "practice"
+ ],
+ [
+  "How do I stop the screen from shaking?",
+  "practice"
+ ],
+ [
+  "I can't find the letters to type.",
+  "typing"
+ ],
+ [
+  "Where is the button for \"A\"?",
+  "typing"
+ ],
+ [
+  "I don't know how to spell my name.",
+  "typing"
+ ]
+]

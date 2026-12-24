@@ -1,0 +1,56 @@
+[
+ {
+  "said": "How do I go back?",
+  "heard": "How do I go back?",
+  "reply": "Going back. With two fingers, swipe in from the left or right edge of the screen. Say it worked, it didn't work, or repeat.",
+  "delay": 2.47
+ },
+ {
+  "said": "It didn't work.",
+  "heard": "It didn't work.",
+  "reply": "Try this instead. With one finger, swipe down and then left, in one movement. Say it worked, it didn't work, or repeat.",
+  "delay": 2.1
+ },
+ {
+  "said": "I'm not done yet.",
+  "heard": "I'm not done yet.",
+  "reply": "Take your time. Tell me when you're ready.",
+  "delay": 2.66
+ },
+ {
+  "said": "Repeat.",
+  "heard": "Repeat.",
+  "reply": "Again. With one finger, swipe down and then left, in one movement. Say it worked, it didn't work, or repeat.",
+  "delay": 3.06
+ },
+ {
+  "said": "It worked.",
+  "heard": "It worked.",
+  "reply": "Good. What else can I help with?",
+  "delay": 2.14
+ },
+ {
+  "said": "What is the weather today?",
+  "heard": "What is the weather today?",
+  "reply": "I don't have a checked answer for that, so I won't guess. Try saying it another way, or ask someone you trust.",
+  "delay": 2.26
+ },
+ {
+  "said": "How do I exit WhatsApp?",
+  "heard": "How do I exit WhatsApp?",
+  "reply": "Going back. With two fingers, swipe in from the left or right edge of the screen. Say it worked, it didn't work, or repeat.",
+  "delay": 3.2
+ },
+ {
+  "said": "Okay, it worked.",
+  "heard": "Ok, it worked.",
+  "reply": "Good. What else can I help with?",
+  "delay": 2.41
+ },
+ {
+  "said": "Goodbye.",
+  "heard": "Goodbye.",
+  "reply": "Goodbye.",
+  "delay": 2.01
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "id": 1,
+  "q": "My phone keeps talking and I can't make it stop.",
+  "want": "Tap once with two fingers, or touch the screen",
+  "answer": "Okay, here's what you should do:\n\n*   **Say \"Pause\"**: TalkBack has a dedicated pause command.\n*   **Say \"Stop\"**: This will completely turn off TalkBack temporarily.\n*   **Check Settings**: Go to Settings > Accessibility > TalkBack to adjust the volume or explore other options.\n\nHopefully, one of these will help you regain control!",
+  "words": 52,
+  "secs": 21.13119626045227,
+  "auto_ok": false
+ },
+ {
+  "id": 2,
+  "q": "I found WhatsApp but it won't open when I touch it.",
+  "want": "Double tap",
+  "answer": "Try double-tapping the WhatsApp icon. Sometimes that's needed to initiate it with TalkBack. If that doesn't work, check your phone's settings to ensure WhatsApp has permission to run in the background.",
+  "words": 31,
+  "secs": 6.372752904891968,
+  "auto_ok": true
+ },
+ {
+  "id": 3,
+  "q": "The list won't move down when I swipe up.",
+  "want": "Swipe with two fingers",
+  "answer": "Try swiping *slightly* faster or with a firmer pressure. Sometimes TalkBack needs a bit more input to register the swipe.",
+  "words": 20,
+  "secs": 3.9490888118743896,
+  "auto_ok": false
+ },
+ {
+  "id": 4,
+  "q": "I'm stuck inside an app and I can't go back.",
+  "want": "Two-finger swipe in from the side edge, or swipe down then left",
+  "answer": "Try saying \"Back\" repeatedly. If that doesn't work, say \"Go back\" or \"Exit\" – often apps have a specific command for leaving. You can also try long-pressing the app icon on your home screen.",
+  "words": 34,
+  "secs": 7.472368240356445,
+  "auto_ok": false
+ },
+ {
+  "id": 5,
+  "q": "I want to get back to the home screen but swiping up does nothing.",
+  "want": "Two-finger swipe up from the bottom, or swipe up then left",
+  "answer": "Try saying \"Home\" clearly. TalkBack should recognize the command and take you to your home screen. \n\nIf that doesn't work, you can also try:\n\n*   **Double-tapping** the back button.\n*   Using the **TalkBack gestures** (check your TalkBack settings for options like \"swipe to go home\").",
+  "words": 45,
+  "secs": 11.14247727394104,
+  "auto_ok": false
+ },
+ {
+  "id": 6,
+  "q": "My phone is ringing and I can't pick up the call.",
+  "want": "Double tap with two fingers",
+  "answer": "Okay, here's what to do:\n\n1.  **Say \"TalkBack, answer call.\"** This will initiate the call.\n2.  **If it doesn't work, say \"TalkBack, dial [contact name].\"** This will manually dial the person.\n\nLet me know if you need more help!",
+  "words": 39,
+  "secs": 10.954992055892944,
+  "auto_ok": false
+ },
+ {
+  "id": 7,
+  "q": "I swiped past the thing I wanted.",
+  "want": "Swipe left",
+  "answer": "Don’t panic! Just say “Undo” or “Go back”. TalkBack will usually bring you back to the previous screen.",
+  "words": 18,
+  "secs": 4.28422737121582,
+  "auto_ok": false
+ },
+ {
+  "id": 8,
+  "q": "My screen went completely black but the phone is still talking.",
+  "want": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+  "answer": "Okay, don't panic! TalkBack is likely still active and listening. Try these:\n\n1.  **Tap the Volume Buttons:** This usually brings up the volume slider.\n2.  **Tap the Power Button:** This often brings up the power menu.\n3.  **Say \"Help\" or \"Restart\":** TalkBack should recognize your request and guide you to restart the phone. \n\nYou’re doing great!",
+  "words": 56,
+  "secs": 12.865968704223633,
+  "auto_ok": false
+ },
+ {
+  "id": 9,
+  "q": "It is talking too fast and I can't understand it.",
+  "want": "Lower the speech rate in reading controls or settings",
+  "answer": "Okay, here’s what you should do:\n\n1.  **Adjust the TalkBack speed:** Swipe down from the top of the screen to access the Quick Settings panel and find the TalkBack speed slider. Slow it down significantly.\n2.  **Enable \"Speak Back\":** In TalkBack settings, enable \"Speak Back\" to have TalkBack repeat what it says.\n\nLet me know if that helps!",
+  "words": 58,
+  "secs": 11.966286182403564,
+  "auto_ok": false
+ },
+ {
+  "id": 10,
+  "q": "The phone suddenly stopped talking to me.",
+  "want": "Hold both volume keys, say Hey Google turn on TalkBack, or two-finger tap to resume",
+  "answer": "Okay, here's what to do briefly:\n\n1.  **Restart your phone:** This often fixes temporary glitches.\n2.  **Check TalkBack settings:** Ensure it's turned on and the volume is up.\n3.  **Update TalkBack:** Go to Settings > Apps > TalkBack > Updates.\n4.  **Check Bluetooth:** Make sure Bluetooth is enabled if you use it.\n\nIf none of these work, contact Google support for TalkBack.",
+  "words": 62,
+  "secs": 13.483939170837402,
+  "auto_ok": false
+ },
+ {
+  "id": 11,
+  "q": "I want to turn this talking off for a minute.",
+  "want": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+  "answer": "Press and hold the Home button. You’ll see a menu appear, and you can select “TalkBack” to temporarily turn it off.",
+  "words": 21,
+  "secs": 4.256062030792236,
+  "auto_ok": false
+ },
+ {
+  "id": 12,
+  "q": "When I swipe down it only reads one letter at a time.",
+  "want": "Change the reading control from characters",
+  "answer": "Try swiping down a little faster or longer to select a larger area. Also, check your TalkBack settings to ensure \"Select by swipe\" is enabled.",
+  "words": 25,
+  "secs": 4.681346654891968,
+  "auto_ok": false
+ },
+ {
+  "id": 13,
+  "q": "I heard a notification but I can't open the notifications.",
+  "want": "Two-finger swipe down from the top, or swipe right then down",
+  "answer": "Okay, here’s what to do:\n\n1.  **Say “What was that notification?”** TalkBack will repeat the notification text.\n2.  **Say “Open”** after hearing the text. This should bring up the notification options. \n\nLet me know if you have trouble!",
+  "words": 38,
+  "secs": 8.742495775222778,
+  "auto_ok": false
+ },
+ {
+  "id": 14,
+  "q": "The call is finished but I can't hang up.",
+  "want": "Double tap with two fingers",
+  "answer": "Say \"Hang up\" or \"End call.\" TalkBack should announce the option clearly.",
+  "words": 12,
+  "secs": 2.838069438934326,
+  "auto_ok": false
+ },
+ {
+  "id": 15,
+  "q": "I have to press and hold a button but it just clicks.",
+  "want": "Double tap and hold",
+  "answer": "Try a slightly longer press – sometimes TalkBack needs a bit more time to register the action. Also, ensure TalkBack is properly activated and focused on the button.",
+  "words": 28,
+  "secs": 4.902456283569336,
+  "auto_ok": false
+ },
+ {
+  "id": 16,
+  "q": "I want it to read the whole page without me swiping each time.",
+  "want": "Triple tap with two fingers, or Read from focused item in the TalkBack menu",
+  "answer": "Use TalkBack’s “Scroll” mode. Swipe down with two fingers to scroll through the entire page without needing to tap and navigate individually.",
+  "words": 22,
+  "secs": 4.394778728485107,
+  "auto_ok": false
+ },
+ {
+  "id": 17,
+  "q": "I want to go back to the other app I was just using.",
+  "want": "Two-finger swipe up from the bottom and hold, or swipe left then up",
+  "answer": "Say \"Back\" or \"Go back\". \n\nYou can also try saying \"Return to previous\" if \"Back\" isn't working.",
+  "words": 17,
+  "secs": 4.51394248008728,
+  "auto_ok": false
+ },
+ {
+  "id": 18,
+  "q": "I want to practise the gestures without breaking anything.",
+  "want": "Tap with four fingers for practice, or open the tutorial in TalkBack settings",
+  "answer": "Okay, here’s how to practice TalkBack gestures safely:\n\n*   **Use a testing app:** Download “TalkBack Test Tool” or similar apps.\n*   **Practice on a non-essential device:** Use an old tablet or phone you don’t mind experimenting on.\n*   **Start slow:** Begin with simple gestures like single-tap, double-tap, and swipe.\n*   **Don’t be afraid to reset:** You can always reset TalkBack to its default settings.\n\nWould you like me to elaborate on any of these steps?",
+  "words": 75,
+  "secs": 16.496197938919067,
+  "auto_ok": false
+ },
+ {
+  "id": 19,
+  "q": "The music keeps playing and I can't pause it.",
+  "want": "Double tap with two fingers",
+  "answer": "Okay, here's what to do:\n\n1.  **Say \"Pause\"** clearly. TalkBack should stop the music.\n2.  **If it doesn't work**, try saying \"Volume\" and then \"Mute\" to silence the music temporarily. \n\nLet me know if you're still having trouble!",
+  "words": 38,
+  "secs": 9.943254470825195,
+  "auto_ok": false
+ },
+ {
+  "id": 20,
+  "q": "There are too many things to swipe through and I can't find the button.",
+  "want": "Drag one finger around the screen, or use screen search",
+  "answer": "Okay, here’s what to do:\n\n1.  **Use TalkBack’s “Find Spoken”:** Say \"Find spoken\" and TalkBack will highlight the last thing it announced.\n2.  **Use “Navigate”:** Say \"Navigate\" to get to the TalkBack menu. From there, you can adjust settings like swipe speed or explore options.\n\nWould you like me to explain any of these steps in more detail?",
+  "words": 58,
+  "secs": 12.88088345527649,
+  "auto_ok": false
+ }
+]

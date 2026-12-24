@@ -1,0 +1,72 @@
+[
+ {
+  "id": 1,
+  "silent_wait": 6.48,
+  "whisper": 1.4437642097473145,
+  "tts": 0.8429648876190186,
+  "total_without_gemini": 8.766729097366333
+ },
+ {
+  "id": 2,
+  "silent_wait": 6.232,
+  "whisper": 1.5785796642303467,
+  "tts": 0.8194987773895264,
+  "total_without_gemini": 8.630078441619872
+ },
+ {
+  "id": 3,
+  "silent_wait": 6.864,
+  "whisper": 1.5965521335601807,
+  "tts": 0.7834932804107666,
+  "total_without_gemini": 9.244045413970948
+ },
+ {
+  "id": 4,
+  "silent_wait": 6.616,
+  "whisper": 1.6421754360198975,
+  "tts": 0.7523574829101562,
+  "total_without_gemini": 9.010532918930053
+ },
+ {
+  "id": 5,
+  "silent_wait": 4.984,
+  "whisper": 2.0009162425994873,
+  "tts": 0.4336080551147461,
+  "total_without_gemini": 7.418524297714233
+ },
+ {
+  "id": 6,
+  "silent_wait": 6.672000000000001,
+  "whisper": 1.544633388519287,
+  "tts": 0.4069671630859375,
+  "total_without_gemini": 8.623600551605225
+ },
+ {
+  "id": 7,
+  "silent_wait": 7.192,
+  "whisper": 1.5815420150756836,
+  "tts": 0.7525784969329834,
+  "total_without_gemini": 9.526120512008667
+ },
+ {
+  "id": 8,
+  "silent_wait": 5.616,
+  "whisper": 1.5395913124084473,
+  "tts": 0.7197291851043701,
+  "total_without_gemini": 7.875320497512817
+ },
+ {
+  "id": 9,
+  "silent_wait": 6.4,
+  "whisper": 1.587965726852417,
+  "tts": 0.7403903007507324,
+  "total_without_gemini": 8.72835602760315
+ },
+ {
+  "id": 10,
+  "silent_wait": 7.048,
+  "whisper": 1.4933586120605469,
+  "tts": 0.4271392822265625,
+  "total_without_gemini": 8.96849789428711
+ }
+]

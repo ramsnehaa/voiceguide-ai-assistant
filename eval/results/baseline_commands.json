@@ -1,0 +1,164 @@
+[
+ {
+  "say": "Done.",
+  "want": "NEXT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "Next.",
+  "want": "NEXT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "I am done",
+  "want": "NEXT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "Repeat.",
+  "want": "REPEAT",
+  "set": "seen",
+  "got": "REPEAT"
+ },
+ {
+  "say": "Again",
+  "want": "REPEAT",
+  "set": "seen",
+  "got": "REPEAT"
+ },
+ {
+  "say": "Abort.",
+  "want": "ABORT",
+  "set": "seen",
+  "got": "ABORT"
+ },
+ {
+  "say": "Cancel",
+  "want": "ABORT",
+  "set": "seen",
+  "got": "ABORT"
+ },
+ {
+  "say": "Stop.",
+  "want": "STOP",
+  "set": "seen",
+  "got": "STOP"
+ },
+ {
+  "say": "Goodbye",
+  "want": "STOP",
+  "set": "seen",
+  "got": "STOP"
+ },
+ {
+  "say": "I'm not done yet",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "I haven't done it",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "I don't understand",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "NEXT"
+ },
+ {
+  "say": "What about the button?",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "ABORT"
+ },
+ {
+  "say": "wait",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "WAIT"
+ },
+ {
+  "say": "I can't find it",
+  "want": "WAIT",
+  "set": "seen",
+  "got": "WAIT"
+ },
+ {
+  "say": "Okay, next step please",
+  "want": "NEXT",
+  "set": "new",
+  "got": "NEXT"
+ },
+ {
+  "say": "Say that again please",
+  "want": "REPEAT",
+  "set": "new",
+  "got": "REPEAT"
+ },
+ {
+  "say": "Can you repeat that?",
+  "want": "REPEAT",
+  "set": "new",
+  "got": "REPEAT"
+ },
+ {
+  "say": "Please cancel this",
+  "want": "ABORT",
+  "set": "new",
+  "got": "ABORT"
+ },
+ {
+  "say": "I did not hear you",
+  "want": "REPEAT",
+  "set": "new",
+  "got": "WAIT"
+ },
+ {
+  "say": "It didn't work",
+  "want": "WAIT",
+  "set": "new",
+  "got": "WAIT"
+ },
+ {
+  "say": "Don't stop",
+  "want": "WAIT",
+  "set": "new",
+  "got": "NEXT"
+ },
+ {
+  "say": "Give me a second, not ready",
+  "want": "WAIT",
+  "set": "new",
+  "got": "WAIT"
+ },
+ {
+  "say": "I am not ready to continue",
+  "want": "WAIT",
+  "set": "new",
+  "got": "NEXT"
+ },
+ {
+  "say": "What does double tap mean?",
+  "want": "WAIT",
+  "set": "new",
+  "got": "NEXT"
+ },
+ {
+  "say": "Nothing happened when I tapped",
+  "want": "WAIT",
+  "set": "new",
+  "got": "WAIT"
+ },
+ {
+  "say": "Hold on",
+  "want": "WAIT",
+  "set": "new",
+  "got": "NEXT"
+ }
+]

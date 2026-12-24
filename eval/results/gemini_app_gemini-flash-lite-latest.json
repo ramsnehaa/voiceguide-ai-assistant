@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "q": "My phone keeps talking and I can't make it stop.",
+  "want": "Tap once with two fingers, or touch the screen",
+  "answer": "Make sure you have your phone in your hand.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.\nWait for the sound.\nSpeak your command clearly.\nSay \"done\" after speaking.",
+  "words": 34,
+  "secs": 1.72,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 2,
+  "q": "I found WhatsApp but it won't open when I touch it.",
+  "want": "Double tap",
+  "answer": "Make sure you are on your home screen.\nGo to your home screen.\nSay \"done\" when ready.\nSwipe right slowly and listen.\nSay \"done\" when you hear app names.\nStop when you hear \"WhatsApp\".\nSay \"done\" when you hear it.\nDouble tap to open it.\nSay \"done\" when it opens.",
+  "words": 50,
+  "secs": 1.74,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 3,
+  "q": "The list won't move down when I swipe up.",
+  "want": "Swipe with two fingers",
+  "answer": "Make sure TalkBack is on.\nFind \"TalkBack\" and open it.\nTurn it on and confirm.\nSwipe right to move forward.\nSwipe left to move back.\nDouble tap to select.",
+  "words": 29,
+  "secs": 8.61,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 4,
+  "q": "I'm stuck inside an app and I can't go back.",
+  "want": "Two-finger swipe in from the side edge, or swipe down then left",
+  "answer": "Make sure you are holding your phone.\nGo to the home screen.\nSay \"done\" when ready.",
+  "words": 16,
+  "secs": 6.66,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 5,
+  "q": "I want to get back to the home screen but swiping up does nothing.",
+  "want": "Two-finger swipe up from the bottom, or swipe up then left",
+  "answer": "Make sure TalkBack is on.\nGo to home screen.\nSay \"done\" when ready.",
+  "words": 13,
+  "secs": 5.36,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 6,
+  "q": "My phone is ringing and I can't pick up the call.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure you have your phone in your hand.\nPhone is ringing.\nSwipe up on the screen.\nSay \"done\" when answered.\nYou will hear the call connect.",
+  "words": 27,
+  "secs": 0.72,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 7,
+  "q": "I swiped past the thing I wanted.",
+  "want": "Swipe left",
+  "answer": "Make sure TalkBack is on.\nSwipe left to move back.\nSay \"done\" after trying.",
+  "words": 14,
+  "secs": 4.3,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 8,
+  "q": "My screen went completely black but the phone is still talking.",
+  "want": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+  "answer": "Make sure your phone is in your hand.\nPress and hold the Home button.\nWait for the sound.\nSay \"Turn off TalkBack\" clearly.\nWait for the phone to reply.",
+  "words": 29,
+  "secs": 6.56,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 9,
+  "q": "It is talking too fast and I can't understand it.",
+  "want": "Lower the speech rate in reading controls or settings",
+  "answer": "Make sure TalkBack is on.\nSwipe left to move back.\nSay \"done\" after trying.",
+  "words": 14,
+  "secs": 4.68,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 10,
+  "q": "The phone suddenly stopped talking to me.",
+  "want": "Hold both volume keys, say Hey Google turn on TalkBack, or two-finger tap to resume",
+  "answer": "Make sure your phone is in your hand.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.\nWait for the sound.\nSpeak your command clearly.\nSay \"done\" after speaking.",
+  "words": 33,
+  "secs": 1.09,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 11,
+  "q": "I want to turn this talking off for a minute.",
+  "want": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+  "answer": "Make sure TalkBack is on.\nPress and hold the Volume Up and Volume Down keys at the same time for three seconds.\nWait for a sound or vibration to confirm TalkBack is off.\nSay \"done\" when you feel the vibration.",
+  "words": 40,
+  "secs": 6.79,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 12,
+  "q": "When I swipe down it only reads one letter at a time.",
+  "want": "Change the reading control from characters",
+  "answer": "Make sure TalkBack is on.\nFind \"TalkBack\" and open it.\nTurn it on and confirm.\nSwipe right to move forward.\nSwipe left to move back.\nDouble tap to select.\nGo to home screen.\nSwipe up with two fingers to open search.\nType the app name.\nSelect the app and open it.\nFind \"Call\" and double tap.\nSwipe up on the screen to answer an incoming call.\nSwipe down on the screen to reject an incoming call.",
+  "words": 76,
+  "secs": 6.13,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 13,
+  "q": "I heard a notification but I can't open the notifications.",
+  "want": "Two-finger swipe down from the top, or swipe right then down",
+  "answer": "Make sure your phone is on.\nGo to the home screen.\nSay \"done\" when ready.\nSwipe down from the top of the screen with two fingers to open the notification shade.\nSay \"done\" when open.\nSwipe right slowly and listen to the notifications.\nSay \"done\" when you hear the notification you want.\nDouble tap on the notification to open it.\nSay \"done\" when it opens.",
+  "words": 65,
+  "secs": 6.56,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": true
+ },
+ {
+  "id": 14,
+  "q": "The call is finished but I can't hang up.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure the phone call is active.\nFind the \"Call\" button on the screen.\nDouble tap to end the call.",
+  "words": 20,
+  "secs": 1.32,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 15,
+  "q": "I have to press and hold a button but it just clicks.",
+  "want": "Double tap and hold",
+  "answer": "Make sure your phone is in your hand.\nSay \"Hey Google\" or hold the Home button.\nSay \"done\" when it starts.",
+  "words": 21,
+  "secs": 1.32,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 16,
+  "q": "I want it to read the whole page without me swiping each time.",
+  "want": "Triple tap with two fingers, or Read from focused item in the TalkBack menu",
+  "answer": "Make sure the phone is in your hand.\nOpen Settings.\nFind \"Accessibility\" and open it.\nFind \"TalkBack\" and open it.\nTurn it on and confirm.",
+  "words": 25,
+  "secs": 6.31,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 17,
+  "q": "I want to go back to the other app I was just using.",
+  "want": "Two-finger swipe up from the bottom and hold, or swipe left then up",
+  "answer": "Make sure WhatsApp is open.\nSwipe up from the bottom of your screen and hold.\nLift your finger when you feel a vibration or hear a sound.\nSwipe right or left to find the other app.\nDouble tap on the app to open it.",
+  "words": 44,
+  "secs": 1.11,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 18,
+  "q": "I want to practise the gestures without breaking anything.",
+  "want": "Tap with four fingers for practice, or open the tutorial in TalkBack settings",
+  "answer": "Make sure TalkBack is turned on.\nFind \"TalkBack\" and open it.\nTurn it on and confirm.\nSwipe right to move forward.\nSwipe left to move back.\nDouble tap to select.",
+  "words": 30,
+  "secs": 5.76,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 19,
+  "q": "The music keeps playing and I can't pause it.",
+  "want": "Double tap with two fingers",
+  "answer": "Make sure your phone is in your hand.\nSay \"Hey Google\" or hold the Home button.\nWait for the sound.\nSpeak your command clearly.",
+  "words": 24,
+  "secs": 1.01,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ },
+ {
+  "id": 20,
+  "q": "There are too many things to swipe through and I can't find the button.",
+  "want": "Drag one finger around the screen, or use screen search",
+  "answer": "Make sure your phone is unlocked and you are on the home screen.\nFind \"TalkBack\" and open it.\nTurn it on and confirm.\nSwipe right to move forward.\nSwipe left to move back.\nDouble tap to select.",
+  "words": 37,
+  "secs": 0.79,
+  "model": "gemini-3.5-flash-lite",
+  "auto_ok": false
+ }
+]

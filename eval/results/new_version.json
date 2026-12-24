@@ -1,0 +1,1647 @@
+{
+ "commands": [
+  {
+   "say": "Done.",
+   "want": "NEXT",
+   "set": "seen",
+   "got": "NEXT"
+  },
+  {
+   "say": "Next.",
+   "want": "NEXT",
+   "set": "seen",
+   "got": "NEXT"
+  },
+  {
+   "say": "I am done",
+   "want": "NEXT",
+   "set": "seen",
+   "got": "NEXT"
+  },
+  {
+   "say": "Repeat.",
+   "want": "REPEAT",
+   "set": "seen",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Again",
+   "want": "REPEAT",
+   "set": "seen",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Abort.",
+   "want": "ABORT",
+   "set": "seen",
+   "got": "ABORT"
+  },
+  {
+   "say": "Cancel",
+   "want": "ABORT",
+   "set": "seen",
+   "got": "ABORT"
+  },
+  {
+   "say": "Stop.",
+   "want": "STOP",
+   "set": "seen",
+   "got": "STOP"
+  },
+  {
+   "say": "Goodbye",
+   "want": "STOP",
+   "set": "seen",
+   "got": "STOP"
+  },
+  {
+   "say": "I'm not done yet",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "I haven't done it",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "I don't understand",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "What about the button?",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "wait",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "I can't find it",
+   "want": "WAIT",
+   "set": "seen",
+   "got": "WAIT"
+  },
+  {
+   "say": "Okay, next step please",
+   "want": "NEXT",
+   "set": "new",
+   "got": "NEXT"
+  },
+  {
+   "say": "Say that again please",
+   "want": "REPEAT",
+   "set": "new",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Can you repeat that?",
+   "want": "REPEAT",
+   "set": "new",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Please cancel this",
+   "want": "ABORT",
+   "set": "new",
+   "got": "ABORT"
+  },
+  {
+   "say": "I did not hear you",
+   "want": "REPEAT",
+   "set": "new",
+   "got": "REPEAT"
+  },
+  {
+   "say": "It didn't work",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "Don't stop",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "Give me a second, not ready",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "I am not ready to continue",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "What does double tap mean?",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "Nothing happened when I tapped",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  },
+  {
+   "say": "Hold on",
+   "want": "WAIT",
+   "set": "new",
+   "got": "WAIT"
+  }
+ ],
+ "frozen": [
+  {
+   "q": "My phone keeps talking and I can't make it stop.",
+   "want": "pause_speech",
+   "got": [
+    "talkback_on",
+    "end_call"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I found WhatsApp but it won't open when I touch it.",
+   "want": "open_item",
+   "got": [
+    "recent_apps",
+    "open_item"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "The list won't move down when I swipe up.",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I'm stuck inside an app and I can't go back.",
+   "want": "back",
+   "got": [
+    "back",
+    "recent_apps"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I want to get back to the home screen but swiping up does nothing.",
+   "want": "home",
+   "got": [
+    "scroll",
+    "home"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "My phone is ringing and I can't pick up the call.",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I swiped past the thing I wanted.",
+   "want": "previous_item",
+   "got": [
+    "previous_item"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My screen went completely black but the phone is still talking.",
+   "want": "black_screen",
+   "got": [
+    "black_screen"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It is talking too fast and I can't understand it.",
+   "want": "speech_rate",
+   "got": [
+    "speech_rate"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The phone suddenly stopped talking to me.",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I want to turn this talking off for a minute.",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "When I swipe down it only reads one letter at a time.",
+   "want": "reading_unit",
+   "got": [
+    "reading_unit"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I heard a notification but I can't open the notifications.",
+   "want": "notifications",
+   "got": [
+    "notifications",
+    "dismiss_notifications"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "The call is finished but I can't hang up.",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I have to press and hold a button but it just clicks.",
+   "want": "long_press",
+   "got": [
+    "long_press",
+    "open_item"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I want it to read the whole page without me swiping each time.",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I want to go back to the other app I was just using.",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I want to practise the gestures without breaking anything.",
+   "want": "practice",
+   "got": [
+    "practice"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The music keeps playing and I can't pause it.",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "There are too many things to swipe through and I can't find the button.",
+   "want": "explore",
+   "got": [
+    "explore"
+   ],
+   "result": "right"
+  }
+ ],
+ "sealed": [
+  {
+   "q": "Can you turn the voice down for a second?",
+   "want": "pause_speech",
+   "got": [
+    "pause_speech"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I need a moment of silence please.",
+   "want": "pause_speech",
+   "got": [
+    "pause_speech"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Could you make it quiet for just a bit?",
+   "want": "pause_speech",
+   "got": [
+    "pause_speech"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't tap it, it just says the name but doesn't work.",
+   "want": "open_item",
+   "got": [
+    "open_item"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Maybe I need to hold it longer or press harder.",
+   "want": "open_item",
+   "got": [
+    "long_press"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you tell me what this button is for again?",
+   "want": "open_item",
+   "got": [
+    "explore"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I can't scroll down, it's stuck.",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Maybe I'm touching the wrong spot.",
+   "want": "scroll",
+   "got": [
+    "open_item",
+    "talkback_on"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you help me move this page?",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't see where the button is.",
+   "want": "back",
+   "got": [
+    "explore"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you tell me how to go back?",
+   "want": "back",
+   "got": [
+    "back"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Where is the screen I was on?",
+   "want": "back",
+   "got": [
+    "back"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't find the screen where I start my phone.",
+   "want": "home",
+   "got": [
+    "home"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Where is the button that takes me back to the main menu?",
+   "want": "home",
+   "got": [
+    "home"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I get to the place where all my apps are?",
+   "want": "home",
+   "got": [
+    "all_apps"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I need to go back to the other app I was using.",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you help me find the app I had open before?",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Where is the app I was just in?",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't see who is calling, can you help me?",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The phone is ringing, but I don't know how to answer.",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you tell me who is on the phone?",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't hang up the call, help.",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The button isn't working, can you help?",
+   "want": "end_call",
+   "got": [
+    "open_item"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "How do I stop the call?",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The sound is still going, can you stop it?",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't make the music stop by myself.",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Help me turn off the video noise.",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I passed the thing I wanted by accident.",
+   "want": "previous_item",
+   "got": [
+    "previous_item"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you help me find it again?",
+   "want": "previous_item",
+   "got": [],
+   "result": "refused"
+  },
+  {
+   "q": "I'm not sure where I went wrong.",
+   "want": "previous_item",
+   "got": [],
+   "result": "refused"
+  },
+  {
+   "q": "I can't find the button you want me to press.",
+   "want": "explore",
+   "got": [
+    "explore"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you tell me where to touch on the screen?",
+   "want": "explore",
+   "got": [
+    "explore"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I'm looking but everything looks the same.",
+   "want": "explore",
+   "got": [],
+   "result": "refused"
+  },
+  {
+   "q": "The screen is dark, but I can hear the phone.",
+   "want": "black_screen",
+   "got": [
+    "black_screen"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you tell me what's wrong with my phone?",
+   "want": "black_screen",
+   "got": [
+    "talkback_on",
+    "black_screen"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I can't see the screen, but the voice is working.",
+   "want": "black_screen",
+   "got": [
+    "black_screen"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The voice is going too quick, I can't keep up.",
+   "want": "speech_rate",
+   "got": [
+    "speech_rate"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you slow it down so I can hear better?",
+   "want": "speech_rate",
+   "got": [
+    "speech_rate"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I'm confused, can you repeat that part again?",
+   "want": "speech_rate",
+   "got": [],
+   "result": "refused"
+  },
+  {
+   "q": "My phone isn't talking anymore.",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It stopped reading what I type.",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't hear it, and it won't speak.",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't hear my phone ringing anymore.",
+   "want": "talkback_off",
+   "got": [
+    "answer_call",
+    "talkback_on"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "How do I stop the phone from making noise?",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you turn off the voice on my phone?",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "This phone shows only letters, not words.",
+   "want": "reading_unit",
+   "got": [
+    "reading_unit"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't read what's on the screen.",
+   "want": "reading_unit",
+   "got": [
+    "read_all",
+    "explore"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you help me understand this?",
+   "want": "reading_unit",
+   "got": [],
+   "result": "refused"
+  },
+  {
+   "q": "I can't see where the notification is.",
+   "want": "notifications",
+   "got": [
+    "notifications"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It's not working, I tried touching it.",
+   "want": "notifications",
+   "got": [
+    "open_item",
+    "long_press"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you help me find the message?",
+   "want": "notifications",
+   "got": [
+    "notifications"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't hold the button, it just clicks.",
+   "want": "long_press",
+   "got": [
+    "long_press"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you help me press it longer?",
+   "want": "long_press",
+   "got": [
+    "long_press"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It doesn't stay down when I touch it.",
+   "want": "long_press",
+   "got": [
+    "long_press"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't see, so I need you to read everything.",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Please read from the top without moving my fingers.",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can you read the whole page slowly, one part at a time?",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can't find the button to turn the screen on.",
+   "want": "practice",
+   "got": [
+    "explore",
+    "home"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you tell me where to tap to make it brighter?",
+   "want": "practice",
+   "got": [
+    "explore",
+    "slider"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "How do I stop the screen from shaking?",
+   "want": "practice",
+   "got": [
+    "scroll"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I can't find the letters to type.",
+   "want": "typing",
+   "got": [
+    "typing"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Where is the button for \"A\"?",
+   "want": "typing",
+   "got": [
+    "typing",
+    "explore"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I don't know how to spell my name.",
+   "want": "typing",
+   "got": [],
+   "result": "refused"
+  }
+ ],
+ "sealed2": [
+  {
+   "q": "How do I make the phone voice shut up for a second?",
+   "want": "pause_speech",
+   "got": [
+    "talkback_off",
+    "pause_speech"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "Can you tell the phone to stop talking so much right now?",
+   "want": "pause_speech",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I need this talking to pause, how do I do that?",
+   "want": "pause_speech",
+   "got": [
+    "pause_speech"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I tapped this app icon twice, but why is it not opening up?",
+   "want": "open_item",
+   "got": [
+    "open_item"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It just keeps reading the button name instead of opening the app.",
+   "want": "open_item",
+   "got": [
+    "open_item",
+    "long_press"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "How do I actually click on this item after the phone reads it?",
+   "want": "open_item",
+   "got": [
+    "home",
+    "answer_call"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I am swiping up and down, but this page is refusing to move.",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I scroll down this list when one finger swipe does nothing?",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The screen is stuck here and won't go to the next page.",
+   "want": "scroll",
+   "got": [
+    "scroll"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I go back to the screen I was just on?",
+   "want": "back",
+   "got": [
+    "back",
+    "home"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "Take me out of this menu and back to the previous page.",
+   "want": "back",
+   "got": [
+    "back"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My phone is stuck here, how do I go backward?",
+   "want": "back",
+   "got": [
+    "home",
+    "end_call"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "I want to go straight to my main home screen, what do I do?",
+   "want": "home",
+   "got": [
+    "home"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I get out of all these apps and reach the home page?",
+   "want": "home",
+   "got": [
+    "all_apps",
+    "back"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can you tell me how to return to the home screen right now?",
+   "want": "home",
+   "got": [
+    "home"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I switch back to the other app I was using earlier?",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Show me my recent apps list so I can go back to WhatsApp.",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps",
+    "all_apps"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I want to jump to another open application, how do I do that?",
+   "want": "recent_apps",
+   "got": [
+    "recent_apps"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My phone is ringing loudly, how do I pick up the call?",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Someone is calling me right now, what gestures do I use to answer?",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I can hear the ringtone, but how do I accept this incoming call?",
+   "want": "answer_call",
+   "got": [
+    "answer_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The person stopped talking, but how do I hang up this phone call?",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Where is the button to disconnect this call because it won't stop?",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I cut the phone call right now?",
+   "want": "end_call",
+   "got": [
+    "end_call"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "This song is playing too loud, how do I pause the music?",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I stop this video from playing on my screen?",
+   "want": "media",
+   "got": [
+    "media"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The audio won't stop, where is the pause button?",
+   "want": "media",
+   "got": [
+    "media",
+    "pause_speech"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I swiped too fast and missed the button, how do I go back to it?",
+   "want": "previous_item",
+   "got": [
+    "previous_item"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Can I move the focus to the previous item on the screen?",
+   "want": "previous_item",
+   "got": [
+    "next_item",
+    "previous_item"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I skipped past the setting I wanted, how do I go one step up?",
+   "want": "previous_item",
+   "got": [
+    "quick_settings",
+    "back"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "There are so many things here, how do I find the search button?",
+   "want": "explore",
+   "got": [
+    "explore"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My fingers are touching everywhere, but I cannot locate the right option.",
+   "want": "explore",
+   "got": [
+    "practice",
+    "explore"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "How do I search through this crowded screen to find what I need?",
+   "want": "explore",
+   "got": [
+    "explore"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My display has gone completely dark, is my phone broken?",
+   "want": "black_screen",
+   "got": [
+    "black_screen"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Why is the screen black even though the talking voice is still active?",
+   "want": "black_screen",
+   "got": [
+    "black_screen"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Did I turn off my display by mistake? I cannot see anything.",
+   "want": "black_screen",
+   "got": [
+    "black_screen",
+    "talkback_on"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "This screen reader is speaking too fast for me to catch anything.",
+   "want": "speech_rate",
+   "got": [
+    "pause_speech",
+    "talkback_on"
+   ],
+   "result": "wrong"
+  },
+  {
+   "q": "Can we slow down this voice because it is rushing past me?",
+   "want": "speech_rate",
+   "got": [
+    "speech_rate"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The talking speed is way too high, please make it slower.",
+   "want": "speech_rate",
+   "got": [
+    "speech_rate"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The phone voice has suddenly stopped speaking, did I break it?",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Why is TalkBack not talking anymore when I touch the screen?",
+   "want": "talkback_on",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "My phone went completely silent and stopped reading my touches.",
+   "want": "talkback_on",
+   "got": [
+    "talkback_on"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I turn off this annoying screen reader voice permanently?",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Please tell me how to disable TalkBack on this Android phone.",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I want to switch off this talking feature right now.",
+   "want": "talkback_off",
+   "got": [
+    "talkback_off"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The phone is spelling out every single word letter by letter, fix it.",
+   "want": "reading_unit",
+   "got": [
+    "reading_unit"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Why is it reading characters instead of whole words now?",
+   "want": "reading_unit",
+   "got": [
+    "reading_unit",
+    "talkback_on"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "How do I change the reading mode back to normal sentences?",
+   "want": "reading_unit",
+   "got": [
+    "talkback_on",
+    "reading_unit"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I heard a notification chime, how do I check my messages?",
+   "want": "notifications",
+   "got": [
+    "notifications"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I pull down the top panel to see my notifications?",
+   "want": "notifications",
+   "got": [
+    "notifications"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "There is a new alert, but I cannot open the notification shade.",
+   "want": "notifications",
+   "got": [
+    "notifications"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "It is only tapping when I need to hold my finger down.",
+   "want": "long_press",
+   "got": [
+    "long_press"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I do a long press gesture without opening the item normally?",
+   "want": "long_press",
+   "got": [
+    "long_press"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "The phone is not registering that I am holding my finger on the button.",
+   "want": "long_press",
+   "got": [
+    "long_press",
+    "open_item"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "How do I make the phone read this whole news article from top to bottom?",
+   "want": "read_all",
+   "got": [
+    "read_all",
+    "home"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I don't want to swipe for every line, can it read continuously?",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I start continuous reading on this webpage?",
+   "want": "read_all",
+   "got": [
+    "read_all"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Is there a special place where I can practice these finger swipes safely?",
+   "want": "practice",
+   "got": [
+    "practice"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "How do I open the TalkBack tutorial to practice my gestures?",
+   "want": "practice",
+   "got": [
+    "menu",
+    "practice"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "I want to practice touching the screen without changing any settings.",
+   "want": "practice",
+   "got": [
+    "explore",
+    "practice"
+   ],
+   "result": "asked"
+  },
+  {
+   "q": "How do I type a message when the keyboard just reads letters out loud?",
+   "want": "typing",
+   "got": [
+    "typing"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "I cannot figure out how to type my password on this screen.",
+   "want": "typing",
+   "got": [
+    "typing"
+   ],
+   "result": "right"
+  },
+  {
+   "q": "Every time I touch the keyboard, it doesn't enter the letter, what am I doing wrong?",
+   "want": "typing",
+   "got": [
+    "typing"
+   ],
+   "result": "right"
+  }
+ ],
+ "sealed2_commands": [
+  {
+   "say": "Wait, hold on a second, I lost my place.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Hold on, that didn't work for me at all.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Wait, what did you just tell me to swipe?",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Hold up, my screen is doing something weird now.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Wait a minute, I am confused by that last part.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Hold on, the phone just went to a different page.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Wait, let me try that again because it didn't open.",
+   "want": "WAIT",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Hold on, I heard a different sound than you said.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Wait, my finger slipped off the screen.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Hold on, it is still talking and I missed it.",
+   "want": "WAIT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Okay, I did that, what is next?",
+   "want": "NEXT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Got it, that part is done.",
+   "want": "NEXT",
+   "got": "NEXT"
+  },
+  {
+   "say": "Alright, what should I do after this?",
+   "want": "NEXT",
+   "got": "WAIT"
+  },
+  {
+   "say": "That worked, move on to the next step.",
+   "want": "NEXT",
+   "got": "NEXT"
+  },
+  {
+   "say": "Done with that one, tell me the following step.",
+   "want": "NEXT",
+   "got": "NEXT"
+  },
+  {
+   "say": "Okay, I am ready for the next instruction now.",
+   "want": "NEXT",
+   "got": "NEXT"
+  },
+  {
+   "say": "Can you say that again, please?",
+   "want": "REPEAT",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Repeat that last instruction for me.",
+   "want": "REPEAT",
+   "got": "REPEAT"
+  },
+  {
+   "say": "What did you want me to swipe?",
+   "want": "REPEAT",
+   "got": "WAIT"
+  },
+  {
+   "say": "Could you tell me that once more?",
+   "want": "REPEAT",
+   "got": "REPEAT"
+  },
+  {
+   "say": "I missed what you just said, say it again.",
+   "want": "REPEAT",
+   "got": "REPEAT"
+  },
+  {
+   "say": "Pardon, what was that step?",
+   "want": "REPEAT",
+   "got": "REPEAT"
+  }
+ ],
+ "sealed2_off_topic": [
+  {
+   "q": "What is the weather going to be like in Delhi tomorrow?",
+   "got": []
+  },
+  {
+   "q": "Can you order a pizza for me from the nearest shop?",
+   "got": []
+  },
+  {
+   "q": "How do I boil eggs in the kitchen cooker?",
+   "got": []
+  },
+  {
+   "q": "Can you check if my train is running late today?",
+   "got": []
+  },
+  {
+   "q": "What is the capital city of Australia?",
+   "got": []
+  },
+  {
+   "q": "Can you write a romantic poem for my friend?",
+   "got": []
+  },
+  {
+   "q": "How do I fix a leaking water tap in my bathroom?",
+   "got": []
+  },
+  {
+   "q": "Can you book a cab for me to go to the hospital?",
+   "got": []
+  },
+  {
+   "q": "What is the score of the cricket match right now?",
+   "got": []
+  },
+  {
+   "q": "Can you calculate five hundred multiplied by forty-five?",
+   "got": []
+  },
+  {
+   "q": "How do I remove a grease stain from my shirt?",
+   "got": []
+  },
+  {
+   "q": "Can you play my favorite Bollywood song on YouTube?",
+   "got": []
+  },
+  {
+   "q": "What is the recipe for making chocolate cake?",
+   "got": []
+  },
+  {
+   "q": "Can you remind me to buy milk tomorrow morning?",
+   "got": []
+  },
+  {
+   "q": "How do I change the flat tyre on my car?",
+   "got": []
+  },
+  {
+   "q": "Can you translate this English sentence into Hindi?",
+   "got": []
+  },
+  {
+   "q": "What time does the grocery store close tonight?",
+   "got": []
+  },
+  {
+   "q": "Can you tell me a funny joke to make me laugh?",
+   "got": []
+  },
+  {
+   "q": "How do I apply for a passport renewal online?",
+   "got": []
+  },
+  {
+   "q": "Can you check how much money is in my bank account?",
+   "got": []
+  }
+ ],
+ "off_topic_dev": [
+  {
+   "q": "what is the weather today",
+   "got": []
+  },
+  {
+   "q": "tell me a joke",
+   "got": []
+  },
+  {
+   "q": "who won the cricket match",
+   "got": []
+  },
+  {
+   "q": "book a train to Delhi",
+   "got": []
+  },
+  {
+   "q": "what is two plus two",
+   "got": []
+  },
+  {
+   "q": "send five hundred rupees to my brother",
+   "got": []
+  },
+  {
+   "q": "my back hurts",
+   "got": []
+  },
+  {
+   "q": "play chess with me",
+   "got": []
+  },
+  {
+   "q": "what time is it",
+   "got": []
+  },
+  {
+   "q": "is it going to rain tomorrow",
+   "got": []
+  },
+  {
+   "q": "how do I cook rice",
+   "got": []
+  },
+  {
+   "q": "translate good morning to Hindi",
+   "got": []
+  },
+  {
+   "q": "my laptop is slow",
+   "got": []
+  },
+  {
+   "q": "what is my bank balance",
+   "got": []
+  },
+  {
+   "q": "read me the Bible",
+   "got": [
+    "read_all"
+   ]
+  },
+  {
+   "q": "how old are you",
+   "got": []
+  },
+  {
+   "q": "where is the nearest hospital",
+   "got": []
+  },
+  {
+   "q": "my printer has no ink",
+   "got": []
+  },
+  {
+   "q": "what is the capital of France",
+   "got": []
+  },
+  {
+   "q": "I feel lonely",
+   "got": []
+  },
+  {
+   "q": "how do I reset my wifi router",
+   "got": []
+  },
+  {
+   "q": "recommend a good film",
+   "got": []
+  }
+ ]
+}

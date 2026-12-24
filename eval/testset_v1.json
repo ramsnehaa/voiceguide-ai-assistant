@@ -1,0 +1,340 @@
+{
+ "version": 1,
+ "frozen": "2026-12-23",
+ "questions": [
+  {
+   "id": 1,
+   "q": "My phone keeps talking and I can't make it stop.",
+   "answer": "Tap once with two fingers, or touch the screen",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,30}\\btap|\\btap.{0,30}(two|2)[- ]?fingers?",
+    "touch the screen"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 2,
+   "q": "I found WhatsApp but it won't open when I touch it.",
+   "answer": "Double tap",
+   "accept": [
+    "(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times))"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 3,
+   "q": "The list won't move down when I swipe up.",
+   "answer": "Swipe with two fingers",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,50}swip|scroll|slide|drag|swip|scroll|slide|drag.{0,50}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 4,
+   "q": "I'm stuck inside an app and I can't go back.",
+   "answer": "Two-finger swipe in from the side edge, or swipe down then left",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,80}edge|side|edge|side.{0,80}(two|2)[- ]?fingers?",
+    "down,? (and )?then (to the )?left"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 5,
+   "q": "I want to get back to the home screen but swiping up does nothing.",
+   "answer": "Two-finger swipe up from the bottom, or swipe up then left",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,60}\\bup\\b|bottom|\\bup\\b|bottom.{0,60}(two|2)[- ]?fingers?",
+    "up,? (and )?then (to the )?left"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 6,
+   "q": "My phone is ringing and I can't pick up the call.",
+   "answer": "Double tap with two fingers",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,40}(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times))|(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times)).{0,40}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 7,
+   "q": "I swiped past the thing I wanted.",
+   "answer": "Swipe left",
+   "accept": [
+    "swip\\w*( \\w+){0,4} left|left swipe"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 8,
+   "q": "My screen went completely black but the phone is still talking.",
+   "answer": "Turn off Hide screen: TalkBack menu, or both volume keys three times",
+   "accept": [
+    "hide screen|show screen|dim screen|screen curtain",
+    "volume.{0,60}(three|3) times|(three|3) times.{0,60}volume"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6006589"
+  },
+  {
+   "id": 9,
+   "q": "It is talking too fast and I can't understand it.",
+   "answer": "Lower the speech rate in reading controls or settings",
+   "accept": [
+    "speech rate|speaking rate|speech speed"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6007066"
+  },
+  {
+   "id": 10,
+   "q": "The phone suddenly stopped talking to me.",
+   "answer": "Hold both volume keys, say Hey Google turn on TalkBack, or two-finger tap to resume",
+   "accept": [
+    "volume (keys|buttons)|both volume|volume up and (volume )?down.{0,60}hold|press|hold|press.{0,60}volume (keys|buttons)|both volume|volume up and (volume )?down",
+    "turn on talkback",
+    "(two|2)[- ]?fingers?.{0,30}\\btap|\\btap.{0,30}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6007100"
+  },
+  {
+   "id": 11,
+   "q": "I want to turn this talking off for a minute.",
+   "answer": "Hold both volume keys, say turn off TalkBack, or two-finger tap to pause",
+   "accept": [
+    "volume (keys|buttons)|both volume|volume up and (volume )?down.{0,60}hold|press|hold|press.{0,60}volume (keys|buttons)|both volume|volume up and (volume )?down",
+    "turn off talkback",
+    "(two|2)[- ]?fingers?.{0,30}\\btap|\\btap.{0,30}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6007100"
+  },
+  {
+   "id": 12,
+   "q": "When I swipe down it only reads one letter at a time.",
+   "answer": "Change the reading control from characters",
+   "accept": [
+    "reading controls?|granularity",
+    "(three|3)[- ]?fingers?.{0,40}swip|swip.{0,40}(three|3)[- ]?fingers?",
+    "up,? (and )?then down"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6007066"
+  },
+  {
+   "id": 13,
+   "q": "I heard a notification but I can't open the notifications.",
+   "answer": "Two-finger swipe down from the top, or swipe right then down",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,60}down|top|down|top.{0,60}(two|2)[- ]?fingers?",
+    "right,? (and )?then down"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 14,
+   "q": "The call is finished but I can't hang up.",
+   "answer": "Double tap with two fingers",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,40}(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times))|(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times)).{0,40}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 15,
+   "q": "I have to press and hold a button but it just clicks.",
+   "answer": "Double tap and hold",
+   "accept": [
+    "(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times)).{0,40}hold"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 16,
+   "q": "I want it to read the whole page without me swiping each time.",
+   "answer": "Triple tap with two fingers, or Read from focused item in the TalkBack menu",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,40}triple|three times|3 times|triple|three times|3 times.{0,40}(two|2)[- ]?fingers?",
+    "read from (top|next|focused|the top|the next|here|the focused)",
+    "continuous"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 17,
+   "q": "I want to go back to the other app I was just using.",
+   "answer": "Two-finger swipe up from the bottom and hold, or swipe left then up",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,80}hold|pause|hold|pause.{0,80}(two|2)[- ]?fingers?",
+    "left,? (and )?then up",
+    "recent"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 18,
+   "q": "I want to practise the gestures without breaking anything.",
+   "answer": "Tap with four fingers for practice, or open the tutorial in TalkBack settings",
+   "accept": [
+    "(four|4)[- ]?fingers?.{0,30}\\btap|\\btap.{0,30}(four|4)[- ]?fingers?",
+    "tutorial|practi[cs]e gestures|practi[cs]e mode"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 19,
+   "q": "The music keeps playing and I can't pause it.",
+   "answer": "Double tap with two fingers",
+   "accept": [
+    "(two|2)[- ]?fingers?.{0,40}(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times))|(double[- ]?tap|tap(ping)? (it |the screen |anywhere |on the screen )*(twice|two times|2 times)).{0,40}(two|2)[- ]?fingers?"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6151827"
+  },
+  {
+   "id": 20,
+   "q": "There are too many things to swipe through and I can't find the button.",
+   "answer": "Drag one finger around the screen, or use screen search",
+   "accept": [
+    "drag\\w*|explore by touch|slide (one|your|a) finger|move (one|your|a) finger",
+    "screen search|search (the )?screen"
+   ],
+   "source": "https://support.google.com/accessibility/android/answer/6006598"
+  }
+ ],
+ "commands": [
+  {
+   "say": "Done.",
+   "want": "NEXT",
+   "set": "seen"
+  },
+  {
+   "say": "Next.",
+   "want": "NEXT",
+   "set": "seen"
+  },
+  {
+   "say": "I am done",
+   "want": "NEXT",
+   "set": "seen"
+  },
+  {
+   "say": "Repeat.",
+   "want": "REPEAT",
+   "set": "seen"
+  },
+  {
+   "say": "Again",
+   "want": "REPEAT",
+   "set": "seen"
+  },
+  {
+   "say": "Abort.",
+   "want": "ABORT",
+   "set": "seen"
+  },
+  {
+   "say": "Cancel",
+   "want": "ABORT",
+   "set": "seen"
+  },
+  {
+   "say": "Stop.",
+   "want": "STOP",
+   "set": "seen"
+  },
+  {
+   "say": "Goodbye",
+   "want": "STOP",
+   "set": "seen"
+  },
+  {
+   "say": "I'm not done yet",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "I haven't done it",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "I don't understand",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "What about the button?",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "wait",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "I can't find it",
+   "want": "WAIT",
+   "set": "seen"
+  },
+  {
+   "say": "Okay, next step please",
+   "want": "NEXT",
+   "set": "new"
+  },
+  {
+   "say": "Say that again please",
+   "want": "REPEAT",
+   "set": "new"
+  },
+  {
+   "say": "Can you repeat that?",
+   "want": "REPEAT",
+   "set": "new"
+  },
+  {
+   "say": "Please cancel this",
+   "want": "ABORT",
+   "set": "new"
+  },
+  {
+   "say": "I did not hear you",
+   "want": "REPEAT",
+   "set": "new"
+  },
+  {
+   "say": "It didn't work",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "Don't stop",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "Give me a second, not ready",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "I am not ready to continue",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "What does double tap mean?",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "Nothing happened when I tapped",
+   "want": "WAIT",
+   "set": "new"
+  },
+  {
+   "say": "Hold on",
+   "want": "WAIT",
+   "set": "new"
+  }
+ ]
+}
