@@ -20,8 +20,8 @@ Voice Guide:  Take your time. Tell me when you're ready.
 Needs Python 3.10 or newer, a microphone and a speaker.
 
 ```bash
-git clone https://github.com/sneharam543/voiceguide-ai.git
-cd voiceguide-ai
+git clone https://github.com/ramsnehaa/voiceguide-ai-assistant.git
+cd voiceguide-ai-assistant
 pip install -r requirements.txt
 python -m voiceguide --setup    # once, with internet
 python -m voiceguide            # from now on, no internet needed
